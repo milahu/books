@@ -495,37 +495,38 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - [John Bach - Git: Der ultimative Anfängerleitfaden, um Git Schritt für Schritt zu lernen (2021)](https://libgen.bz/file.php?md5=06eade58d6404565359e581fb200224c)
   - todo übersetzen: [Susannah Gardner - BitTorrent for Dummies (2005)](https://annas-archive.gl/search?q=Susannah+Gardner+-+BitTorrent+for+Dummies)
   - [Chris Minnick, Eva Holland, Nikhil Abraham, John Paul Mueller, Luca Massaron, Barry Burd - Coding Alles-in-einem-Band für Dummies (2023)](https://annas-archive.gl/md5/9c62799f157bdb653ee7e87e22aa32c5)
+    ([Zusatzmaterial](https://application.wiley-vch.de/books/sample/3527721088_zusatzmaterialien.zip))
+    - [Chris Minnick - Coding Alles-in-einem-Band für Dummies (2023)](https://libgen.bz/file.php?md5=f01962486d1ab219df48e68f0796ed71)
+      ([Zusatzmaterial](https://application.wiley-vch.de/books/sample/3527721088_zusatzmaterialien.zip))
   - [Daniel Lorig - Programmieren lernen für Dummies (2021)](https://annas-archive.gl/md5/bc2da5c25914afd356146c3ddc233b53)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527718516.zip))
   - [John B. Arden - Gedächtnistraining für Dummies (2015)](https://annas-archive.gl/md5/5c3f54f6e06bec3356423f19f91f948e)
-  - todo: Thomas Rose - Programmieren lernen in 15 Minuten am Tag für Dummies
+  - [Thomas Rose - Programmieren lernen in 15 Minuten am Tag für Dummies (2026)](https://libgen.bz/file.php?md5=24fb9366d5e4d54183a74250c1703e61)
     ([Übungsaufgaben](https://application.wiley-vch.de/books/sample/3527723587.zip))
-  - todo: Dan Gookin - C programmieren lernen für Dummies
+  - [Dan Gookin - C programmieren lernen für Dummies (2017)](https://libgen.bz/file.php?md5=ada258ca1b56bad538657ba83062c587)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527713425_beispiele.zip))
-  - todo: Stephen R. Davis - C++ programmieren lernen für Dummies
+  - [Stephen R. Davis - C++ programmieren lernen für Dummies (2016)](https://libgen.bz/file.php?md5=740434a3cf215b5c9b52d6adb25415c3)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527713182.zip))
-  - todo: Chris Minnick et al - Coding: Alles-in-einem-Band für Dummies
-    ([Zusatzmaterial](https://application.wiley-vch.de/books/sample/3527721088_zusatzmaterialien.zip))
-  - todo: Chris Minnick - Coding mit KI für Dummies
+  - [Chris Minnick - Coding mit KI für Dummies (2024)](https://libgen.bz/file.php?md5=441f7da360d90e910f11022ec7f14d16)
     ([Codebeispiele](https://application.wiley-vch.de/books/sample/3527722106_Codebeispiele.zip))
-  - todo: Lars M. Blöhdorn - Englisch für Dummies
+  - [Lars M. Blöhdorn - Englisch für Dummies (2024)](https://libgen.bz/file.php?md5=50a2dd5a68292df793b7459f10c438ad)
     ([Übungsmaterial](https://application.wiley-vch.de/books/sample/352772222X_Activity-Sheet.pdf))
     ([Audiodateien](https://application.wiley-vch.de/books/sample/352772222X.zip))
-  - todo: Hildegard Rudolph - Englisch lernen in 15 Minuten am Tag für Dummies
+  - [Hildegard Rudolph - Englisch lernen in 15 Minuten am Tag für Dummies](https://libgen.bz/file.php?md5=8282b24c276e88a1af155ed027fc33f9)
     ([Audiodateien](https://application.wiley-vch.de/books/sample/3527719822.zip))
-  - todo: Markus Dörr - Erfolgreiches Zeitmanagement für Dummies
+  - [Markus Dörr - Erfolgreiches Zeitmanagement für Dummies (2022)](https://libgen.bz/file.php?md5=d0b25c861721a3893fb304d27699cf1b)
     ([Bonuskapitel](https://application.wiley-vch.de/books/sample/352771930X_bonus.pdf))
-  - todo: Mark Zegarelli - Grundlagen der Mathematik für Dummies
+  - [Mark Zegarelli - Grundlagen der Mathematik für Dummies (2024)](https://libgen.bz/file.php?md5=f57ec69ac9e4de67cba144b4f33442dc)
     ([Bonuskapitel](https://application.wiley-vch.de/books/sample/3527719199_loesungen.pdf))
     ([Lösungen](https://application.wiley-vch.de/books/sample/3527721975_loesungen.pdf))
-  - todo: E.-G. Haffner - Informatik für Dummies. Das Lehrbuch
+  - [Ernst Georg Haffner - Informatik für Dummies, Das Lehrbuch (2023)](https://libgen.bz/file.php?md5=e8de4f63dfd2963b2ec85ba799bcfa01)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527710248.zip))
     ([Zusatzmaterial](https://application.wiley-vch.de/books/sample/3527720243_Code.zip))
   - [John Paul Mueller - Algorithmen für Dummies (2017)](https://annas-archive.gl/md5/ed9e857bdd52c454ad11c280accf4f14)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527713816.zip))
-  - todo: Mark C. Layton - Agiles Projektmanagement für Dummies
+  - [Mark C. Layton - Agiles Projektmanagement für Dummies (2026)](https://libgen.bz/file.php?md5=32c974156b5528523c383b6164459c45)
     ([Beispieldateien](https://application.wiley-vch.de/books/sample/3527714766.zip))
-  - todo: Hildegard Rudolph - Spanisch lernen in 15 Minuten am Tag für Dummies
+  - [Hildegard Rudolph - Spanisch lernen in 15 Minuten am Tag für Dummies (2024)](https://libgen.bz/file.php?md5=daec6c250bbcca3260a5b5a3f9ce1fc1)
     ([Audiodateien](https://application.wiley-vch.de/books/sample/3527721592.zip))
   - todo: Andrew D. Kaufman - Russisch für Dummies
   - todo: Wendy Abraham - Chinesisch für Dummies
