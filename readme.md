@@ -41,6 +41,10 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Julia Cameron - Der Weg des Künstlers. Ein spiritueller Pfad zur Aktivierung unserer Kreativität (2000)](https://annas-archive.gl/md5/da4690f5a73b27c03fcfaefc88d86295)
     ([Hörbuch](cas/btih/95c07b916bc39d8fdea348d8d604d7e9bcf8f205.torrent))
     - original: [Julia Cameron - The Artist's Way: A Spiritual Path to Higher Creativity (1992)](https://annas-archive.gl/search?q=Julia+Cameron+-+The+Artist%27s+Way)
+  - [Eugene T. Gendlin - Focusing: Selbsthilfe bei der Lösung persönlicher Probleme (1978)](https://annas-archive.gl/md5/662c57ecbed9cad10773e1d03ddb63da)
+    - original: [Eugene T. Gendlin - Focusing (1978)](https://annas-archive.gl/search?q=Eugene+Gendlin+-+Focusing)
+      - aka: Focusing: How to Open Up Your Deeper Feelings and Intuition
+      - aka: Focusing: How to Gain Direct Access to Your Body's Knowledge
   - [Ryan Holiday - Der tägliche Stoiker: 366 nachdenkliche Betrachtungen über Weisheit, Beharrlichkeit und Lebensstil (2017)](https://annas-archive.gl/md5/f39f3fb19fd42ae3a99fc9519cdf9f93)
     ([Hörbuch](cas/btih/44b5421c5de575f3de6bee6091428028a5248349.torrent))
     - original: [Ryan Holiday - The Daily Stoic: 366 Meditations on Wisdom, Perseverance, and the Art of Living (2016)](https://annas-archive.gl/search?q=Ryan+Holiday+-+The+Daily+Stoic)
