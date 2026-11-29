@@ -1054,6 +1054,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - todo: Gary Allen - Die Insider: Baumeister Der Neuen Welt Ordnung, Band 2 (1985)
 - [Johannes Jürgenson - Das Gegenteil ist wahr, Band 1](https://annas-archive.gl/search?q=Johannes+J%C3%BCrgenson+-+Das+Gegenteil+ist+wahr)
   - [Johannes Jürgenson - Das Gegenteil ist wahr, Band 2](https://annas-archive.gl/search?q=Johannes+J%C3%BCrgenson+-+Das+Gegenteil+ist+wahr)
+- [Landolf Scherzer - Urlaub für rote Engel: Reportagen. Mit einem Vorwort von Günter Wallraff (2011)](https://annas-archive.gl/search?q=Landolf+Scherzer+-+Urlaub+f%C3%BCr+rote+Engel)
 - todo: Ryke Geerd Hammer - Vermächntis einer neuen Medizin, Band 2: Psychosen, Syndrome, Krebs, Straftaten
 - todo: zensierte bücher
   - https://vho.org/censor/Censor.html
