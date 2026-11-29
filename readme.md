@@ -1064,6 +1064,16 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - todo: zensierte bücher
   - https://vho.org/censor/Censor.html
     - https://vho.org/censor/D.html
+- António Damásio
+  - [António Damásio - Descartes' Irrtum: Fühlen, Denken und das menschliche Gehirn (1994)](https://libgen.bz/file.php?md5=30d16476dfc0df94ecb8cf2f3b3d0db5)
+    - original: [António Damásio - Descartes' Error: Emotion, Reason and the Human Brain (1994)](https://annas-archive.gl/search?q=Antonio+Damasio+-+Descartes+Error)
+  - [António Damásio - Der Spinoza-Effekt: Wie Gefühle unser Leben bestimmen](https://annas-archive.gl/search?q=Antonio+Damasio+-+Der+Spinoza-Effekt)
+  - [António Damásio - Selbst ist der Mensch: Körper, Geist und die Entstehung des menschlichen Bewusstseins](https://annas-archive.gl/search?q=Antonio+Damasio+-+Selbst+ist+der+Mensch)
+  - [António Damásio - Ich fühle, also bin ich](https://annas-archive.gl/search?q=Antonio+Damasio+-+Ich+f%C3%BChle+also+bin+ich)
+  - [António Damásio - Wie wir denken, wie wir fühlen: Die Ursprünge unseres Bewusstseins (2021)](https://libgen.bz/file.php?md5=a2e6da5b032361c467e723610d66f716)
+  - [António Damásio - Im Anfang war das Gefühl: Der biologische Ursprung menschlicher Kultur (2017)](https://libgen.bz/file.php?md5=ffc40bdc2de59a440bcb1cac0d7553ca)
+  - [Antonio Damasio - Natürliche Intelligenz und Bewusstsein in Zeiten von KI (2026)](https://libgen.bz/file.php?md5=aba41b8b8b4a2bc89c2b43e4e4075d18)
+  - [Daniel Kahneman, António Damásio, Jean-François Marmion - Die Psychologie der Dummheit (2020)](https://libgen.bz/file.php?md5=b8c07ea53fd93fe261f913f5b15e344e)
 
 
 <!-- </books> -->
