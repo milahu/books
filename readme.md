@@ -167,7 +167,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - todo übersetzen: [Jared Diamond - The Worst Mistake in the History of the Human Race (1987)](https://duckduckgo.com/?q=Jared+Diamond+The+Worst+Mistake+in+the+History+of+the+Human+Race+1987&ia=web)
       - This short, influential essay is almost tailor-made for your question. Diamond argues that adopting agriculture often reduced nutritional diversity and increased disease, social stratification, and labor burdens. He describes agriculture as a catastrophe for human well-being, despite its enormous demographic and political consequences.
       - Central idea: The agricultural revolution may have been humanity's biggest mistake, even if it made civilization possible.
-    - todo: John Zerzan - Against Civilization: Readings and Reflections (1999) (expanded edition 2005)
+    - todo übersetzen: [John Zerzan - Against Civilization: Readings and Reflections (2005)](https://archive.org/details/AgainstCivilizationReadingsAndReflectionsEnlargedEdition)
       - One of the most radical thinkers in the anti-civilization tradition. Zerzan associates the emergence of agriculture and permanent settlement with domestication, social control, alienation, and the loss of more immediate, unmediated ways of living. His critique extends beyond the state to technology, symbolic culture, and the structures of civilization itself.
       - Central idea: The problem isn't merely that civilization became hierarchical; civilization itself transformed human existence in damaging ways.
       - Best for: radical anti-civilization philosophy. His claims are considerably more sweeping and controversial than Scott's historical arguments. His bibliography includes several related works.
