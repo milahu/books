@@ -703,10 +703,10 @@ german: bücher zum thema selbstorganisation (rote pillen)
         You cannot accuse me of this pitiable barrenness, this feeble evasion.
         I not only tell you that my hero wrote a **revolutionist's handbook**:
         I give you the handbook at full length for your edification, **if you care to read it**."
-  - todo: wo ist das "Handbuch für Revolutionäre" von George Bernard Shaw?!
-    - todo: where is the "revolutionist's handbook" by George Bernard Shaw?!
   - [George Bernard Shaw - Revolutionist's Handbook (1903)](https://annas-archive.gl/md5/826d05e30e92426c0698e21a5fff7f49#page-227))
     - "Beware of false knowledge; it is more dangerous than ignorance." — George Bernard Shaw
+    - [George Bernard Shaw - Handbuch des Revolutionärs (1972)](https://github.com/milahu/george-bernard-shaw-handbuch-des-revolutionaers-1972)
+      - "Ein gelehrter Mann ist ein fauler Spast, der seine Zeit verschwendet mit Studieren. Hüte dich vor seinem falschen Wissen, es ist gefährlicher als Unwissenheit." — George Bernard Shaw
   - The line appeared in a fictional pamphlet written by a character in Shaw's play "Man and Superman." https://www.snopes.com/fact-check/george-shaw-false-knowledge/
 - todo übersetzen: [Carl J. Friedrich, Zbigniew K. Brzezinski - Totalitarian Dictatorship and Autocracy (1956)](https://annas-archive.gl/search?q=Carl+Friedrich+-+Totalitarian+Dictatorship+and+Autocracy)
   - "To envisage what this technological advance means in terms of political control, one has only to think of the weapons field.
