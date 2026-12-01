@@ -591,6 +591,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
       - Why he fits: Your idea that people perform normality to gain admission to a larger social order is a question about how norms govern behavior.
       - Foucault helps explain how people may internalize standards of acceptable conduct and police themselves, even without anyone explicitly threatening them.
   - [Erich Fromm - Die Furcht vor der Freiheit (1941)](https://annas-archive.gl/search?q=Erich+Fromm+-+Die+Furcht+vor+der+Freiheit)
+    ("Angst vor Freiheit")
     - original: [Erich Fromm - Escape from Freedom (1941)](https://annas-archive.gl/search?q=Erich+Fromm+-+Escape+from+Freedom)
     - Fromm asks why people who have gained individual freedom sometimes seek security by submitting to authority or conforming to social expectations. His concept of secondary bonds is particularly relevant: people who have lost older forms of belonging can seek replacement attachments that relieve their isolation.
     - Your proposed mechanism has a similar structure: weakened communal belonging creates a hunger for recognition, and conformity becomes a way to gain acceptance.
