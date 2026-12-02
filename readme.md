@@ -97,7 +97,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo übersetzen: [Jim Knight - Better Conversations: Coaching Ourselves and Each Other to Be More Credible, Caring, and Connected (2015)](https://libgen.bz/file.php?md5=46914ce15f1d294dba7d423778ac102d)
   - todo übersetzen: [Emily Alison, Laurence Alison - Rapport: The Four Ways to Read People, Communicate Better, and Build Lasting Connections (2020)](https://annas-archive.gl/md5/e50d7f55a34161266015547f1b7b5c83)
   - todo übersetzen: [Sherry Turkle - Reclaiming Conversation (2015)](https://annas-archive.gl/search?q=Sherry+Turkle+-+Reclaiming+Conversation)
-  - todo: Nicholas A. Christakis, James H. Fowler - Connected!: Die Macht Sozialer Netzwerke Und Warum Glück Ansteckend Ist (2008)
+  - todo: Nicholas A. Christakis, James H. Fowler - Connected! Die Macht Sozialer Netzwerke Und Warum Glück Ansteckend Ist (2008)
     - original: [Nicholas A. Christakis, James H. Fowler - Connected: The Surprising Power of Our Social Networks and How They Shape Our Lives (2008)](https://annas-archive.gl/search?q=Nicholas+A.+Christakis%2C+James+H.+Fowler+-+Connected)
   - [Rutger Bregman - Moralische Ambition: Wie man aufhört, sein Talent zu vergeuden und etwas schafft das wirklich zählt (2024)](https://annas-archive.gl/search?q=Rutger+Bregman+-+Moralische+Ambition)
     ([Hörbuch](cas/btih/0e7769af25bd71d1fe879ff91e3a9d974c2fe84e.torrent))
@@ -223,10 +223,18 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - [David Rogers Webb - Die große Enteignung (2024)](https://github.com/milahu/enteignung)
   - original: [David Rogers Webb - The Great Taking (2023)](https://thegreattaking.com/read-online-or-download)
   - [James Dale Davidson - Das souveräne Individuum: Der Übergang zum Informationszeitalter (2024)](https://annas-archive.gl/md5/48c61c3fba6ac99dbd14febaadf34547)
-  - [André Schmitt - Wenn die Krise kommt (2025)](https://github.com/milahu/andre-schmitt-wenn-die-krise-kommt-2025)
+  - André Schmitt
+    - [André Schmitt - Wenn die Krise kommt (2025)](https://github.com/milahu/andre-schmitt-wenn-die-krise-kommt-2025)
     - [André Schmitt - Krisenvorsorge: Gewappnet für den Ernstfall (2025)](https://github.com/milahu/andre-schmitt-krisenvorsorge-2025)
     - [André Schmitt - Widerstand: Kampf um die Freiheit (2025)](https://github.com/milahu/andre-schmitt-widerstand-2025)
     - [Andre Schmitt, Dr. Alexander Krah - Grey Man: Im Schatten der Gefahr (2024)](https://github.com/milahu/andre-schmitt-grey-man-2024)
+    - [André Schmitt - Wer bleibt, verliert - Vermögensschutz & Krisenvorsorge in einer instabilen Welt (2026?)](https://github.com/milahu/andre-schmitt-wer-bleibt-verliert-2026)
+    - [André Schmitt - Mission Mindset (2025)](https://github.com/milahu/andre-schmitt-mission-mindset-2025)
+    - [André Schmitt - Augen Auf! Wie du Gefahr erkennst, bevor sie dich erkennt (2026)](https://github.com/milahu/andre-schmitt-augen-auf-2026)
+    - todo: André Schmitt - TPC - Total Preparedness Concept: Der Weg zur persönlichen Freiheit - warum "überleben" nicht alles ist (2026)
+      WIP
+    - todo: Andre Schmitt - PULK: Wie man als Kollektiv aus dem manipulierten System ausbricht und eine funktionierende Parallelstruktur aufbaut (2026)
+      WIP
   - [Dominik Kettner - Der digitale Euro: Die größte Enteignung der Geschichte (2025)](https://github.com/milahu/der-digitale-euro-von-dominik-kettner-2025)
   - [Antony C. Sutton - Der Krieg gegen das Gold (2024)](https://libgen.bz/file.php?md5=c9d561a0d0adc83234a47ec8560e7cb2)
   - [Liam Scheff - Official stories](https://github.com/milahu/officialstories) - Official stories exist to protect officials...
@@ -296,6 +304,94 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Grace Llewellyn - Das Teenager Befreiungs Handbuch (2014)](https://github.com/milahu/teenager-befreiungs-handbuch-von-grace-llewellyn-2014)
   - [John Holt - Bildung in Freiheit: Das John-Holt-Buch zum eigenständigen Lernen (2009)](https://github.com/milahu/bildung-in-freiheit-von-john-holt-2009)
     - todo übersetzen: [John Holt - Escape from Childhood: The Needs and Rights of Children (1974)](https://annas-archive.gl/search?q=John+Holt+-+Escape+from+Childhood)
+  - todo: John Holt - Aus schlauen Kindern werden Schüler: Von dem, was in der Schule verlernt wird (1964)
+    WIP
+    - original: [John Holt - How Children Fail (1964)](https://annas-archive.gl/search?q=John+Holt+-+How+Children+Fail)
+    - aka: John Holt - Wie Kinder versagen (1964)
+  - todo: John Holt - Wie kleine Kinder schlau werden (1967)
+    WIP
+    - original: [John Holt - How Children Learn (1967)](https://annas-archive.gl/search?q=John+Holt+-+How+Children+Learn)
+    - aka: John Holt - Wie Kinder lernen (1967)
+    - todo: goodreads: merge editions https://www.goodreads.com/book/show/95909232 and https://www.goodreads.com/book/show/573003
+  - [Paulo Freire - Pädagogik der Unterdrückten (1968)](https://annas-archive.gl/search?q=Paulo+Freire+-+P%C3%A4dagogik+der+Unterdr%C3%BCckten)
+    - english: [Paulo Freire - Pedagogy of the Oppressed (1968)](https://annas-archive.gl/search?q=Paulo+Freire+-+Pedagogy+of+the+Oppressed)
+    - kurz:
+      - Freire kritisiert das sogenannte Bankiers-Konzept der Erziehung: Lehrer deponieren Wissen in Schülern, die dieses passiv aufnehmen und speichern sollen.
+      - Eine solche Pädagogik fördere die Anpassung an die bestehende Welt, anstatt Menschen dazu zu befähigen, diese Welt zu verändern.
+      - Seine Alternative ist die Praxis als Verbindung von Reflexion und aktivem Handeln.
+      - Vermutlich eines der Bücher, das deiner These von der passiven Weltsicht am nächsten kommt.
+  - Bücher über die Trennung von Theorie und Praxis
+    - John Dewey
+      - [John Dewey - Demokratie und Erziehung: Eine Einleitung in die philosophische Pädagogik (1916)](https://annas-archive.gl/md5/1d7c5dd97041d78d0c6c89b4dbfb8afe)
+        - original: [John Dewey - Democracy and Education: An Introduction to the Philosophy of Education (1916)](https://annas-archive.gl/search?q=John+Dewey+-+Democracy+and+Education)
+        - Lernen durch Erfahrung und gesellschaftliche Beteiligung
+      - todo: John Dewey - Erziehung durch und für Erfahrung (1938)
+        - original: [John Dewey - Experience and Education: The needs, the problems, and the possibilities of education (1938)](https://annas-archive.gl/search?q=John+Dewey+-+Experience+and+Education)
+        - aka: John Dewey - Erziehung und Erfahrung (1938)
+        - Lernen muss an konkrete Erfahrungen anknüpfen
+        - todo: goodreads: merge editios: https://www.goodreads.com/book/show/96575694 and https://www.goodreads.com/book/show/739202
+        - data:
+          - Published: 1994 by Klett-Cotta
+          - ISBN-13: 9783608933468
+          - ISBN-10: 3608933468
+          - worldcat: https://search.worldcat.org/title/75435037
+      - todo: John Dewey - Erfahrung und Natur
+        - todo: mehrere übersetzungen? Martin Suhr, Michael Hampe
+      - todo: Martin Suhr - John Dewey zur Einführung
+      - todo: John Dewey - Art as Experience
+    - todo: Matthew B. Crawford - Ich schraube, also bin ich (2009)
+      - Handwerkliche Arbeit als Quelle von Autonomie und Selbstwirksamkeit
+    - todo: Richard Sennett - Handwerk (2008)
+      - Denken und praktisches Handeln gehören zusammen
+    - todo: Seymour Papert - Mindstorms: Children, Computers, and Powerful Ideas (1980)
+      - Lernen durch Programmieren, Experimentieren und Konstruieren
+    - todo: Margret Rasfeld, Stephan Breidenbach - Schule im Aufbruch (2014)
+      - Eigenverantwortliches und projektorientiertes Lernen
+  - Bücher über die Schule als gesellschaftliche Selektionsmaschine
+    - todo: Samuel Bowles, Herbert Gintis - Schooling in Capitalist America (1976)
+      - Schule als Vorbereitung auf berufliche Hierarchien
+    - todo: Paul Willis - Learning to Labour (1977)
+      - Wie schulischer Widerstand zur Reproduktion der Arbeiterklasse beitragen kann
+    - todo: Pierre Bourdieu, Jean-Claude Passeron - Die Illusion der Chancengleichheit (1970)
+      - Reproduktion gesellschaftlicher Klassen durch Bildung
+    - todo: Randall Collins - The Credential Society (1979)
+      - Bildungsabschlüsse als Zugangsbeschränkung zu Berufen
+    - todo: Reinhard Kahl - Lob des Fehlers (1999)
+      - Fehler, Lernkultur und schulische Entwicklung
+    - todo: Michel Foucault - Überwachen und Strafen (1975)
+      - Institutionelle Disziplinierung und Normalisierung
+    - todo: Bryan Caplan - The Case Against Education (2018)
+      - Bildungsabschlüsse als Signal für Intelligenz, Fleiß und Konformität
+  - Bücher über das aufgeschobene Leben, Passivität und Selbstwirksamkeit
+    - todo: Jean Liedloff - The Continuum Concept (1975)
+      - Beteiligung von Kindern am alltäglichen Leben
+    - todo: Grace Llewellyn - The Teenage Liberation Handbook (1991)
+      - Selbstbestimmtes Lernen statt jahrelanger Vorbereitung auf das Leben
+    - todo: Peter Gray - Free to Learn (2013)
+      - Autonomie, freies Spiel und selbstbestimmte Entwicklung
+    - todo: Robert Levine - The Psychology of Waiting – Eine Landkarte der Zeit (1997)
+      - Gesellschaftliche Organisation und Wahrnehmung von Zeit
+    - todo: Erich Fromm - Haben oder Sein (1976)
+      - Wissen besitzen versus lebendig und produktiv tätig sein
+    - todo: Martin Seligman - Helplessness (1975)
+      - Erlernte Hilflosigkeit
+    - todo: Albert Bandura - Self-Efficacy: The Exercise of Control (1997)
+      - Selbstwirksamkeit und die Erfahrung eigener Handlungsmöglichkeiten
+  - Homeschooling, Unschooling und Individualförderung
+    - todo: John Holt - How Children Learn
+      - Natürliches, neugiergetriebenes Lernen
+    - todo: John Holt - Teach Your Own
+      - Selbstbestimmte Bildung außerhalb der Schule
+    - todo: Alexander S. Neill - Summerhill
+      - Demokratische Schule und freiwilliger Unterricht
+    - todo: Daniel Greenberg - Free at Last
+      - Radikal selbstbestimmte Bildung
+    - todo: Maria Montessori - The Montessori Method
+      - Selbstständiges Lernen durch konkrete Tätigkeiten
+    - todo: Ken Robinson, Lou Aronica - The Element
+      - Individuelle Begabungen und Interessen
+    - todo: John Dewey - The School and Society
+      - Schule als aktiver gesellschaftlicher Lebensraum
   - [Gunda Frey - Das verstaatlichte Kind (2022)](https://github.com/milahu/das-verstaatlichte-kind-von-gunda-frey-2022)
   - [Raik Garve - Vom Schöpfer zum Sklaven (2024)](https://github.com/milahu/vom-schoepfer-zum-sklaven-von-raik-garve-2024)
 - [Vince Ebert - Wot Se Fack Deutschland (2025)](https://github.com/milahu/wot-se-fack-von-vince-ebert-2025)
@@ -365,10 +461,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
     ([worldcat.org](https://search.worldcat.org/title/19722406))
     ([openlibrary.org](https://openlibrary.org/books/OL2122492M/Kontinuita%CC%88t_und_Wandel_amerikanischer_und_sowjetischer_Politik_in_Nah-_und_Mittelost_1967_bis_1980))
   - [Udo Ulfkotte - Interessenspezifische Nahostpolitik der Großmächte im Nahen Osten 1948-1979 (1984)](https://annas-archive.gl/search?q=Udo+Ulfkotte+-+Interessenspezifische+Nahostpolitik)
+- todo: [Peter Scholl-Latour](https://www.goodreads.com/author/show/442134.Peter_Scholl_Latour)
 - [Mattias Desmet - Die Psychologie des Totalitarismus (2023)](https://annas-archive.gl/md5/bd63e21a89fe2e9c6128578f98e054f7)
   - [Gustave Le Bon - Psychologie der Massen (1895)](https://annas-archive.gl/md5/bb2170c5816491bae8a676e51f12cae5)
   - [Hannah Arendt - Elemente und Ursprünge totaler Herrschaft: Antisemitismus, Imperialismus, totale Herrschaft (1951)](https://annas-archive.gl/search?q=Hannah+Arendt+-+Elemente+und+Urspr%C3%BCnge+totaler+Herrschaft)
     - original: [Hannah Arendt - The Origins of Totalitarianism (1951)](https://annas-archive.gl/search?q=Hannah+Arendt+%E2%80%94+The+Origins+of+Totalitarianism)
+  - todo: Klaus Brenner - Die Massen beeinflussen: Die psychologischen Techniken, mit denen wenige gelernt haben, Milliarden von Menschen zu lenken (2026)
 - [Stephanie Seneff - Tödliches Vermächtnis Glyphosat (2025)](https://github.com/milahu/toedliches-vermaechtnis-glyphosat-stephanie-seneff-2025)
 - [Lutz Dammbeck - Das Netz - Die Konstruktion des Unabombers (2004)](https://libgen.bz/file.php?md5=93c7d32bd3adfff756c0e9954fa68aa2)
   (Doku: [Das Netz (2004)](https://www.youtube.com/watch?v=DgHlhBceR78#title=Das%20Netz%20Lutz%20Dammbeck%20und%20der%20Unabomber))
@@ -402,13 +500,19 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - englisch: [Michel Foucault - Madness and Civilization (1961)](https://annas-archive.gl/md5/7589225ed8955fc069c01bbb0979df13)
 - [Ivan Illich - Entschulung der Gesellschaft (1971)](https://annas-archive.gl/md5/f6d5d1f2bf074cc2b89c35358ad7ccf1)
   (todo: print version)
+  WIP
   - english: [Ivan Illich - Deschooling Society (1971)](https://annas-archive.gl/search?q=Ivan+Illich+-+Deschooling+Society)
   - [Ivan Illich - Selbstbegrenzung. Eine Politische Kritik Der Technik (1973)](https://annas-archive.gl/md5/31a4befb9511371b09fa469068089ee9)
     (todo: print version)
+    WIP
   - [Ivan Illich - Die Nemesis der Medizin: Von den Grenzen des Gesundheitswesens (1977)](https://github.com/milahu/ivan-illich-nemesis-der-medizin-1977)
+    - todo: Ivan Illich - Die Nemesis der Medizin. Die Kritik der Medikalisierung des Lebens (2007)
+      WIP
   - todo: Ivan Illich - Vom Recht auf Gemeinheit
+    WIP
   - [Thierry Paquot - Ivan Illich: Denker und Rebell (2017)](https://annas-archive.gl/search?q=Thierry+Paquot+-+Ivan+Illich)
   - todo: Martina Kaller-Dietrich - Ivan Illich
+    WIP
 - [Wolf-Dieter Storl, Christian Rätsch, Claudia Müller-Ebeling - Hexenmedizin: Die Wiederentdeckung einer verbotenen Heilkunst - schamanische Tradition in Europa (2013)](https://annas-archive.gl/md5/fef32879f98bad3b92e616c73bb9d6bb)
   - [Christian Rätsch - Der heilige Hain: Germanische Zauberpflanzen, heilige Bäume und schamanische Rituale (2005)](https://annas-archive.gl/md5/44dded117e735887e6e8bd54b124d8a0) (fixme: blurry)
   - [Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen](https://annas-archive.gl/md5/279c32ec43406f5d84f77820037da69f) (fixme: epub)
@@ -546,6 +650,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
     ([Zusatzmaterial](https://application.wiley-vch.de/books/sample/3527718028.zip))
   - [Rudolf Theelen - Naturheilkunde für Dummies (2026)](https://annas-archive.gl/md5/74fdeaff899793437ae9f1a8f6260f6d)
 - todo: Herbert Marcuse - Kritik der reinen Toleranz (1967)
+  WIP
   - [Herbert Marcuse - Repressive Toleranz (1965)](https://www.marcuse.org/herbert/pubs/60spubs/65reprtoleranzdt.htm)
     - "Wenn Toleranz in erster Linie dem Schutz und der Erhaltung einer repressiven Gesellschaft dient,
       wenn sie dazu herhält, die Opposition zu neutralisieren und die Menschen gegen andere und bessere Lebensformen immun zu machen,
@@ -773,32 +878,102 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Rolf Peter Sieferle - Selbstverständnisse der Moderne (1991)](https://annas-archive.gl/md5/1c319dfc1c0ef870bac68516b58f3c1c)
   - [Rolf Peter Sieferle - Die Krise der menschlichen Natur. Zur Geschichte eines Konzepts (1989)](https://github.com/milahu/rolf-peter-sieferle-krise-der-menschlichen-natur-2021)
   - todo: Rolf Peter Sieferle - Fortschrittsfeinde? Opposition gegen Technik und Industrie von der Romantik bis zur Gegenwart. Die Sozialverträglichkeit von Energiesystemen (1984)
+    WIP
   - todo: Rolf Peter Sieferle - Der unterirdische Wald. Energiekrise und industrielle Revolution (1982)
+    WIP
   - todo: Rolf Peter Sieferle - Bevölkerungswachstum und Naturhaushalt. Studien zur Naturtheorie der klassischen Ökonomie (1990)
+    WIP
   - [Rolf Peter Sieferle - Die Konservative Revolution. Fünf biographische Skizzen (1995)](https://github.com/milahu/rolf-peter-sieferle-die-konservative-revolution-2019)
   - [Rolf Peter Sieferle - Epochenwechsel: Die Deutschen an der Schwelle zum 21. Jahrhundert. Werkausgabe Band 1 (2017)](https://github.com/milahu/rolf-peter-sieferle-epochenwechsel-2017)
 - [Marcus Klöckner - Möge die gesamte Republik mit dem Finger auf sie zeigen (2022)](https://annas-archive.gl/search?q=Möge+die+gesamte+Republik+mit+dem+Finger+auf+sie+zeigen)
-- [Michael Grandt - Junge globale Führerin: Annalena Baerbock (2021)](https://annas-archive.gl/md5/29581f77ab5fa0567440f5554e6560b4)
+- [Michael Grandt](https://www.goodreads.com/author/show/623261.Michael_Grandt)
+  - [Michael Grandt - Junge globale Führerin: Annalena Baerbock (2021)](https://annas-archive.gl/md5/29581f77ab5fa0567440f5554e6560b4)
   - [Michael Grandt - Adolf Hitler - Geboren in Versaille? (2013)](https://annas-archive.gl/md5/fe7a80f2266e443ab58743644cb5e0bf)
   - [Michael Grandt - Der kommende Bankencrash und wie Sie sich davor schützen können (2024)](https://annas-archive.gl/md5/18b9c601d7be0482c423279b8bcb702d)
   - [Michael Grandt - Deutschland und der Zwei-plus-Vier-Vertrag: Hintergründe - Wortbrüche - Lügen (2024)](https://annas-archive.gl/md5/bfc7f86f9841d2681c50aa774734a4be)
-  - todo: Michael Grandt - Adolf Hitler - eine Korrektur: band 1 bis 6
-  - todo: Michael Grandt - Ohne SPD wäre Hitler nicht an die Macht gekommen
   - todo: Michael Grandt - Deutschland muss vernichtet werden
+    (2025)
+    WIP
+    https://www.kopp-verlag.de/a/deutschland-muss-vernichtet-werden%21
+    https://www.kobo.com/de/de/search?query=Michael+Grandt&sort=Temperature&fclanguages=de&pagenumber=1&ssId=IkOGxu-a0bySw7HsP8SAD&sId=a438a35b-9196-49a0-8d53-92ec93185149
+  - todo: Udo Ulfkotte, Michael Grandt - Europa vor dem Crash: Was Sie jetzt wissen müssen, um sich und Ihre Familie zu schützen (2011)
+    WIP
+  - todo: Michael Grandt - Kommt die Klima-Diktatur? Eine faktenreiche Analyse des grünen Klimawahns
+    WIP
+  - todo: Michael Grandt - Vorsicht Enteignung! Der Griff nach Ihrem Vermögen
+    WIP
+  - Michael Grandt - Adolf Hitler - eine Korrektur
+    ([banned on goodreads](https://www.goodreads.com/search?qid=&tab=books&filter=all&page=1&q=Michael+Grandt+Adolf+Hitler))
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 1
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 2
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 3
+      (banned on amazon)
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 4
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 5
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 6
+      WIP
+    - todo: Michael Grandt - Adolf Hitler - eine Korrektur, Band 7
+      WIP
+  - todo: Michael Grandt - Der Staatsbankrott kommt! Hintergründe die man kennen muss
+    WIP
+  - todo: Michael Grandt - Das Handbuch der Selbstversorgung: Überleben in der Krise
+    WIP
+  - todo: Michael Grandt - Schlachtfeld Deutschland: Wie die Regierung unser Land in den Krieg treibt
+    WIP
+  - todo: Michael Grandt - Jesus: Leben und Wirken des Jesus von Nazareth
+    WIP
+  - todo: Michael Grandt - Ohne SPD wäre Hitler nicht an die Macht gekommen
+    WIP (wrong book? Joachim Siegerist - Ich kann den Mund nicht halten)
+  - todo: Michael Grandt - Schwarzbuch Waldorf
+    WIP
+    - Entspricht die Anthroposophie als Grundlage der Waldorfpädagogik der Werteordnung unseres Grundgesetzes?
+      Sind die Waldorfschulen esoterisch-okkulte Weltanschauungsinstitute?
+      Vertrat Rudolf Steiner rassistisches Gedankengut?
+  - todo: Michael Grandt - Schlachtfeld Ukraine: Angriff oder Präventionskrieg
+  - todo: Michael Grandt - Das Heilige Land. Geschichte des Alten Israel
+    WIP
+  - todo: Michael Grandt - Der Untergang des Römischen Reiches
+    WIP
+  - todo: Michael Grandt - Antibiotika aus der Natur: Sanfte Heilung durch natürliche Medizin
+    WIP
+  - todo: Michael Grandt - Ihre Vorsorgemappe: So schützen Sie Ihr Vermögen – Die wichtigsten Praxis-Tipps
+  - todo: Michael Grandt - Lexikon der antiken Mythen und Gestalten
+  - todo: Michael Grandt - Mittelmeerkulturen in der Antike
+  - todo: Michael Grandt - Die Grünen: Zwischen Kindersex, Kriegshetze und Zwangsbeglückung
+  - todo: Michael Grandt - Olaf Scholz – Der rote Wolf im Schafspelz
+  - todo: Michael Grandt - Der Crash der Lebensversicherungen: Die enttarnte Lüge von der angeblich sicheren Vorsorge
+  - todo: Michael Grandt - Die römischen Kaiser: Von Augustus bis zum Ende des Imperiums - Eine Chronik
+  - todo: Michael Grandt - GEZ: Wie mit Zwangsgebühren Staatspropaganda finanziert wird und warum diese abgeschafft werden sollten (2018)
+  - todo: Michael Grandt - Vorsicht Lebensversicherung! Was Sie wissen müssen, um Ihr Geld zu schützen
+  - todo: Michael Grandt - Schwarzbuch Satanismus. Innenansicht eines religiösen Wahnsystems
+  - todo: Michael Grandt - Klassiker der antiken Geschichtsschreibung
+  - todo: Michael Grandt - Jugendokkultismus. Faszination des Verborgenen
+  - todo: Michael Grandt - Die Geschichte Roms. Von den Etruskern bis zum Untergang des römischen Reiches
 - todo: Michael Brückner - Achtung Finanzdiktatur (2025)
+  https://www.kobo.com/de/de/search?query=Michael+Br%C3%BCckner+-+Achtung+Finanzdiktatur&pagenumber=1&fclanguages=de&ssId=EnrE0WRgxEBkXOdn5r9x0&sId=23e854c9-0117-4444-b666-8bb4ec18016f
+- todo: Andreas Eenfeldt - Echt fett: Iss dich satt und nimm ab: Warum uns Kohlenhydrate und Zucker süchtig machen (2018)
 - [Daniel Gräber - Akte Atomausstieg (2025)](https://annas-archive.gl/md5/e4d93124133f0802944fc6c608856f7e)
 - [Stephan Berndt - Alois Irlmaier (2009)](https://annas-archive.gl/search?q=Stephan+Berndt+-+Alois+Irlmaier)
 - [Klaus-Rüdiger Mai - Angela Merkel - Zwischen Legende und Wirklichkeit - Eine kritische Biografie (2024)](https://annas-archive.gl/md5/c828f2ce662fa4567a23d832c47e43c9)
 - todo: Gemeinschaft für Frieden und Gerechtigkeit - Angst und Lüge
+  (2023)
+  - todo: Gemeinschaft für Frieden und Gerechtigkeit - Demokratie versus Parteienherrschaft: Wege und Entscheidung zu einer wahren Demokratie (2020)
 - [Alain Felkel - Aufstand: die Deutschen als rebellisches Volk (2009)](https://annas-archive.gl/md5/20e1c9e02fa4ac01f358512191ca0335)
 - todo: Peter Holzer - Aufstand der Leistungsträger (2025)
 - todo: Joseph P. Farrell - Babylons Bankster
+  WIP
 - [Wolf-Dieter Storl - Bekannte und vergessene Gemüse](https://annas-archive.gl/search?q=Wolf-Dieter+Storl+-+Bekannte+und+vergessene+Gemüse)
   - [Wolf-Dieter Storl - Die Unkräuter in meinem Garten](https://annas-archive.gl/search?q=Die+Unkräuter+in+meinem+Garten)
 - [Peter Orzechowski - Besatzungszone: Wie und warum die USA noch immer Deutschland kontrollieren (2019)](https://annas-archive.gl/search?q=Peter+Orzechowski+-+Besatzungszone)
 - [Bruno Bandulet - Beuteland: Die systematische Plünderung Deutschlands seit 1945 (2016)](https://annas-archive.gl/search?q=Bruno+Bandulet+-+Beuteland)
 - [Neville Goddard - Bewusstsein ist die einzige Realität](https://annas-archive.gl/search?q=Neville+Goddard+Bewusstsein+ist+die+einzige+Realität) (esoterik-schrott?) (ähnlich wie Eckhart Tolle?)
 - todo: Ben Goldfarb - Biber: Das verblüffende, geheime Leben der fleißigen Nagetiere und warum wir sie brauchen
+  DOWNRANK
 - [Michael Brückner - Die Akte Wikipedia: Falsche Informationen und Propaganda in der Online-Enzyklopädie (2017)](https://annas-archive.gl/search?q=Michael+Brückner+-+Die+Akte+Wikipedia)
 - todo: Infektionen verstehen - statt fürchten
 - todo: Ist eine Erkältung ansteckend
@@ -807,37 +982,68 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - todo: Schamanisches Wissen für eine neue Zeit
 - todo: Der Garten der Druiden
 - todo: Kopfküche
+  WIP
 - todo: Lehr- und Lernpräferenzen kennen und nutzen
+  https://www.kopp-verlag.de/Lehr-und-Lernpraeferenzen-kennen-und-nutzen.htm?websale8=kopp-verlag&pi=B4004828&ci=%24_AddOn_%24
 - todo: Persönlichkeitstypen
+  https://www.kopp-verlag.de/?query=Pers%C3%B6nlichkeitstypen&sid=2212890504ab61b4f8e25f926e0f68&act=search
+- todo: Anna Müller, Sebastian Friedrich - Sag mir was du magst, und ich verrate dir wer du bist: Was Vorlieben über unsere Persönlichkeit aussagen (2015)
+  WIP
 - todo: Unterschiedliche Persönlichkeitstypen im Umgang mit Stressoren
 - todo: Besser umgehen mit Persönlichkeitstypen
 - todo: Persönlichkeitspsychologie, Intelligenz und Persönlichkeitstypologie. Ein Überblick
+  https://www.kopp-verlag.de/?query=Pers%C3%B6nlichkeitspsychologie&sid=2212890504ab61b4f8e25f926e0f68&act=search
 - todo: Zwischenmenschliche Beziehungen verstehen: Menschen lesen lernen und verstehen
+  https://www.kopp-verlag.de/Zwischenmenschliche-Beziehungen-verstehen:-Menschen-lesen-lernen-und-verstehen.htm?websale8=kopp-verlag&pi=BADC978D&ci=%24_AddOn_%24
 - todo: Warum Kinder so verschieden sind
+  https://www.kopp-verlag.de/Warum-Kinder-so-verschieden-sind.htm?websale8=kopp-verlag&pi=B0709195&ci=%24_AddOn_%24
 - todo: Beziehungen im Spiegel der Aura
+  https://www.kopp-verlag.de/Beziehungen-im-Spiegel-der-Aura.htm?websale8=kopp-verlag&pi=B1074752&ci=%24_AddOn_%24
 - todo: Beziehungen in der Sozialen Arbeit lebendig gestalten
+  https://www.kopp-verlag.de/Beziehungen-in-der-Sozialen-Arbeit-lebendig-gestalten.htm?websale8=kopp-verlag&pi=BAE5AD37&ci=%24_AddOn_%24
 - todo: Interne Kommunikation
+  https://www.kopp-verlag.de/Interne-Kommunikation.htm?websale8=kopp-verlag&pi=BC0DED47
 - todo: Lehrer-Schüler-Beziehungen konstruktiv gestalten
 - todo: [Psychologie, Soziologie und Pädagogik](https://annas-archive.gl/search?q=Psychologie%2C+Soziologie+und+P%C3%A4dagogik)
 - todo: Soziologie der Persönlichkeit
+  https://www.kopp-verlag.de/?query=Soziologie+der+Pers%C3%B6nlichkeit&sid=2212890504ab61b4f8e25f926e0f68&act=search
 - Gerhard Wisnewski
   - [Gerhard Wisnewski - Das Titanic-Attentat: Die wahren Hintergründe der Schiffskatastrophe (2012)](https://annas-archive.gl/search?q=Gerhard+Wisnewski+-+Das+Titanic-Attentat)
   - [Gernhard Wisnewski - verheimlicht vertuscht vergessen 2026: Was 2025 nicht in der Zeitung stand](https://annas-archive.gl/search?q=verheimlicht+-+vertuscht+-+vergessen+2026)
 - [Helmut Sterz - Die Impf-Mafia (2026)](https://annas-archive.gl/search?q=Die+Impf-Mafia)
 - todo: NGOs - Das größte Geheimdienstprojekt aller Zeiten!- 2 DVDs, Laufzeit ca. 216 Minuten
+  https://www.kopp-verlag.de/a/ngos-das-groesste-geheimdienstprojekt-aller-zeiten%21-14
 - todo: Migration ohne Grenzen- DVD, ca. 90 Min.
+  https://www.kopp-verlag.de/a/migration-ohne-grenzen-8
 - todo: Die grüne Energiekrise- DVD, ca. 100 Min.
+  https://www.kopp-verlag.de/a/die-gruene-energiekrise-3
 - [William Engdahl - Geheimakte NGOs](https://annas-archive.gl/search?q=William+Engdahl+Geheimakte+NGOs)
 - todo: Malcolm Gladwell - Blink: Die Macht des unbewussten Denkens (2024)
+  https://www.kobo.com/de/de/audiobook/blink-89
+  WIP
+  - [Adam Grant - Hidden Potential: Die Wissenschaft des Erfolgs (2024)](https://annas-archive.gl/md5/f121deec4dcb9c5adf76c955261925e7)
+  - [Hoss und Hopf - Jeden Tag einen Schritt: Wie du täglich erfolgreicher wirst (2024)](https://annas-archive.gl/md5/89def2a7fdb0375ea02ae20151d91454)
 - [Dave Canterbury - Bushcraft - Erste Hilfe - Notfallversorgung in der Wildnis - schnell und einfach (2021)](https://annas-archive.gl/md5/4f7591bee2c24ac3e3b38a6694bdba57)
 - [Lothar Hirneise - Chemotherapie heilt Krebs und die Erde ist eine Scheibe. Enzyklopädie der unkonventionellen Krebstherapien (2002)](https://annas-archive.gl/search?q=Chemotherapie+heilt+Krebs+und+die+Erde+ist+eine+Scheibe&check=1)
 - [Thomas Chrobok - Codex Humanus - Band 1-4](https://annas-archive.gl/search?q=Codex+Humanus)
 - todo: Jack Schafer - Das Geheimnis sympathischer Menschen: Ein FBI-Agent enthüllt, wie man Vertrauen gewinnt und Beziehungen aufbaut (Körpersprache) (2025)
+  WIP
 - [Alex Jones - Das große Erwachen: Wie wir die Globalisten besiegen und die nächste große Renaissance einläuten (2024)](https://annas-archive.gl/md5/da1aebb678a81a4b08478faa4c3b5aec)
 - [Johann C. Köber - Das große Handbuch der Stiftungen: Wie Sie mit Stiftungen Ihr Vermögen gestalten und Ihr Erbe sichern](https://annas-archive.gl/search?q=Köber+-+Handbuch+der+Stiftungen)
 - todo: Paul Stamets - Das große Netz: Wie Pilze die Welt retten können
+  (2025)
+  WIP
 - todo: Berndt Rieger - Das Heilwissen der Mönche und Kräuterhexen: Rezepte und Anwendungen traditioneller Naturheilkunde
-- todo: David Ray Griffin - Das Neue Pearl Harbor - Band 1: Beunruhigende Fragen zur Bush-Regierung und zum 11. September
+  (2023)
+  WIP
+- David Ray Griffin
+  - todo: David Ray Griffin - Das Neue Pearl Harbor - Band 1: Beunruhigende Fragen zur Bush-Regierung und zum 11. September
+    (2016)
+    WIP
+    - original: [David Ray Griffin - The New Pearl Harbor (2004)](https://annas-archive.gl/search?q=David+Ray+Griffin+-+The+New+Pearl+Harbor)
+  - todo: David Ray Griffin - Das Neue Pearl Harbor, Band 2: Der 11. September - Vertuschung und Enthüllung (2016)
+    WIP
+    - original: [David Ray Griffin - The New Pearl Harbor, Revisited: 9/11, the Cover-Up, and the Exposé (2012)](https://annas-archive.gl/search?q=David+Ray+Griffin+-+The+New+Pearl+Harbor)
 - [David Talbot - Das Schachbrett des Teufels: Die CIA, Allen Dulles und der Aufstieg Amerikas heimlicher Regierung (2016)](https://annas-archive.gl/search?index=&page=1&sort=&display=&q=Das+Schachbrett+des+Teufels)
 - [Jim Macgregor - Der Krieg, der nicht enden durfte: Wie das Anglo-Amerikanische Establishment den Ersten Weltkrieg absichtlich in die Länge zog (2019)](https://annas-archive.gl/md5/d96ed0a3f58351290dad179b6283c22a)
 - todo: Hans Jörg Schmidt - Der Klima-Lockdown: Was ist Realität? Was ist Manipulation?
@@ -846,6 +1052,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - [Ronen Bergman - Der Schattenkrieg: Israel und die geheimen Tötungskommandos des Mossad (2018)](https://annas-archive.gl/search?q=Ronen+Bergman+-+Der+Schattenkrieg)
 - [Igor R. Schafarewitsch - Der Todestrieb in der Geschichte: Erscheinungsformen des Sozialismus (2016)](https://annas-archive.gl/search?q=Igor+R.+Schafarewitsch+-+Der+Todestrieb+in+der+Geschichte)
 - todo: Anselm Grün - Der Umgang mit dem Bösen
+  WIP?
 - [Friedrich Hayek - Der Weg zur Knechtschaft](https://annas-archive.gl/search?q=Friedrich+Hayek+-+Der+Weg+zur+Knechtschaft)
 - [Emmanuel Todd - Der Westen im Niedergang: Ökonomie, Kultur und Religion im freien Fall (2024)](https://annas-archive.gl/search?q=Emmanuel+Todd+-+Der+Westen+im+Niedergang)
 - [Thorsten Polleit - Des Teufels Geld: Der faustische Fiatgeld-Pakt – wie wir ihn kündigen und zu gutem Geld zurückkehren (2023)](https://annas-archive.gl/md5/3c0596a02b39da6ad02593e911c195e2)
@@ -856,10 +1063,13 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - [Thor Kunkel - Das Wörterbuch der Lügenpresse (2020)](https://annas-archive.gl/search?q=Thor+Kunkel+-+Das+Wörterbuch+der+Lügenpresse)
 - [Robert F. Kennedy - Das wahre Gesicht des Dr. Fauci: Bill Gates, die Pharmaindustrie und der globale Krieg gegen Demokratie und Gesundheit (2022)](https://annas-archive.gl/md5/6d6e130d71324b87b89b39a156df2c8e)
 - todo: Christian Pantle - Der Bauernkrieg
+  WIP
 - [Thomas Cowan - Der Ansteckungsmythos: Warum Viren nicht die Ursache von Krankheiten sind (2021)](https://annas-archive.gl/search?q=Thomas+Cowan+-+Der+Ansteckungsmythos)
 - [Stefan Schubert - Der geheime Krieg gegen Deutschland (2024)](https://annas-archive.gl/search?q=Stefan+Schubert+-+Der+geheime+Krieg+gegen+Deutschland)
   - todo: Stefan Schubert - Der Bürgerkrieg kommt
+    WIP?
 - todo: David Wengenroth - Der Fall Olaf Latzel
+  https://www.kopp-verlag.de/Der-Fall-Latzel.htm?websale8=kopp-verlag&pi=BC01E13D&ci=%24_AddOn_%24
 - [Bradley Nelson - Der Emotionscode: Wie Sie Ihre eingeschlossenen Emotionen lösen für mehr Gesundheit und Wohlbefinden](https://annas-archive.gl/search?q=Bradley+Nelson+-+Der+Emotionscode)
 - [John Coleman - Der Club of Rome: Die größte "Denkfabrik" der neuen Weltordnung](https://annas-archive.gl/search?q=John+Coleman+-+Der+Club+Of+Rome)
   - [John Coleman - Die Hierarchie der Verschwörer: das Komitee der 300](https://annas-archive.gl/search?  q=John+Coleman+-+Die+Hierarchie+der+Verschwörer)
@@ -878,10 +1088,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - Ökologie
   - [Alain de Benoist - Abschied vom Wachstum: Für eine Kultur des Maßhaltens (2017)](https://annas-archive.gl/md5/5aa6ff8e62861b1bd59b207448f78752)
   - todo: Alain de Benoist - Nach dem Wachstum
+    WIP?
   - [Alain de Benoist - Heide sein: Zu einem Neuanfang. Die europäische Glaubensalternative (2016)](https://annas-archive.gl/md5/e88f12e940c0b5f85bcf2935a5e30c9e)
   - [Alain de Benoist - Aufstand der Kulturen - Europäisches Manifest für das 21. Jahrhundert (2015)](https://annas-archive.gl/md5/8dbf851fe1c1f61b7fe81d9a25ce1e4a)
   - [Alain de Benoist - Welche Religion für Europa? Ein Gespräch über die religiöse Identität der Völker Europas (1992)](https://annas-archive.gl/md5/977b46253ddd5ea2e859d4a8ce6cd45b)
   - todo: Alain de Benoist - Kritik der Menschenrechte: Warum Universalismus und Globalisierung die Freiheit bedrohen (2024)
+    WIP
   - [Niko Paech - Befreiung vom Überfluss (2011)](https://annas-archive.gl/search?q=Niko+Paech++Befreiung+vom+%C3%9Cberfluss)
   - [Volker Mohr - Der Verlust des Ortes (2017)](https://annas-archive.gl/md5/fdf2f4067aea795de830e843481f63fa)
     - In diesem kaplaken über den »Verlust des Ortes« umkreist er die Auswirkungen einer »Perfektion der Technik« ebenso wie die daraus resultierende Entortung des Menschen und Vernutzung aller noch unberührten oder nur organisch in den Dienst genommenen Räume.
@@ -897,6 +1109,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - todo: Max Öchsner - Emotionale Alchemie: Die Kunst, mit sich selbst im Einklang zu sein (2025)
 - [David Brooks - Charakter: Die Kunst, Haltung zu zeigen (2015)](https://annas-archive.gl/md5/3fb1dd2fa1cabb1b9d2a4956afe32a82)
 - todo: Larken Rose - Der Nutzmensch: Handbuch für den modernen Tyrannen (2021)
+  WIP
 - [Heinrich Mann - Der Untertan (1918)](https://annas-archive.gl/search?index=&page=1&sort=&ext=pdf&ext=epub&lang=de&display=&q=Heinrich+Mann+-+Der+Untertan&check=1)
 - [Kurt Hättasch - Fangschuß: Notizen aus der U-Haft (2026)](https://github.com/milahu/kurt-haettasch-fangschuss-2026)
 - [Aron Pielka - Bauzeit: Shlomo, der Knast und die freie Welt (2025)](https://github.com/milahu/aron-pielka-bauzeit-2025)
@@ -904,10 +1117,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo übersetzen: [David Keirsey - Please Understand Me II (1998)](https://annas-archive.gl/search?q=David+Keirsey+-+Please+Understand+Me+II)
   - [C.G. Jung - Psychologische Typen (1921)](https://archive.org/details/Psychologische_Typen)
     - todo: C.G. Jung - Gesammelte Werke, Band 6: Psychologische Typen (2023)
+      WIP
     - english: C.G. Jung - Psychological Types (1921)
       - [C.G. Jung - Collected Works, Volume 6: Psychological Types](https://jungiancenter.org/wp-content/uploads/2023/09/Vol-6-psychological-types.pdf)
   - [Friedrich Nietzsche - Jenseits von Gut und Böse (1886)](https://archive.org/details/bub_gb_YIURAAAAYAAJ)
   - todo: Howard Gardner - Abschied vom IQ: Die Rahmentheorie der vielfachen Intelligenzen (1991)
+    WIP
     - original: [Howard Gardner - Frames Of Mind: The Theory Of Multiple Intelligences (1983)](https://annas-archive.gl/search?q=Howard+Gardner+-+Frames+Of+Mind)
   - todo übersetzen: [John L. Holland - Making Vocational Choices: A Theory of Vocational Personalities and Work Environments (1973)](https://annas-archive.gl/search?q=John+Holland+Making+Vocational+Choices)
     - todo übersetzen: [John L. Holland - A Theory of Vocational Choice (1959)](https://ia600108.us.archive.org/view_archive.php?archive=/24/items/wikipedia-scholarly-sources-corpus/10.1037%252Fh0034974.zip&file=10.1037%252Fh0040767.pdf)
@@ -948,9 +1163,13 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Armin Mohler - Die konservative Revolution (1949)](https://annas-archive.gl/search?q=Armin+Mohler+-+Die+konservative+Revolution)
   - todo: Manfred Kleine-Hartlage - Die liberale Gesellschaft und ihr Ende. Über den Selbstmord eines Systems (2013)
   - todo: Armin Mohler - Der faschistische Stil (2020)
+    WIP
   - todo: Armin Mohler - Liberalenbeschimpfung
+    WIP
   - todo: Armin Mohler - Sex und Politik
+    WIP
   - todo: Caroline Sommerfeld, Martin Lichtmesz - Mit Linken leben (2017)
+    WIP
   - todo: Ellen Kositza, Götz Kubitschek - Das Buch im Haus nebenan (2020)
   - todo: Andreas Vonderach - Gab es Germanen? Eine Spurensuche (2017)
   - todo: Alexander Schleyer - Defend Europe: Eine Aktion an der Grenze (2018)
@@ -983,6 +1202,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo übersetzen: [Anne D. Wallace - Walking, Literature, and English Culture: The Origins and Uses of Peripatetic in the Nineteenth Century (1993)](https://annas-archive.gl/md5/9c0a2a61950dfba40cfbf798364f333c)
   - todo übersetzen: [Jenny Pickerill - Eco-communities: Surviving Well Together (2025)](https://annas-archive.gl/md5/d77aa6080f14862f0ae06138ec698f46)
 - todo: [Katrin Seele - Peripatetisches Philosophieren (2021)](https://doi.org/10.1007/978-3-476-05770-9_3)
+  https://sci-hub.ru/https://doi.org/10.1007/978-3-476-05770-9_3
   - todo: [Der Ausweg: Peripatetische Philosophie. In: Thomas Bernhard - Erzählungen. Cornelsen Verlag Berlin. S. 18-19.](http://www.peripatetiker.com/15125/index.html)
   - todo: [Thomas Bernhard - Gehen](http://www.peripatetiker.com/1168.html)
   - todo: [Katrin Seele - Beim Denken gehen, beim Gehen denken: Die Peripatetische Unterrichtsmethode. Münster: Lit-Verlag](http://www.peripatetiker.com/15125/index.html)
@@ -1001,6 +1221,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - create abstract concept drawings and then refine them
     - It starts with five basic shapes — circle, oval, square, cylinder and rectangle — and then introduces line, mass, perspective, light and shading before moving toward more complex subjects.
   - todo: Bert Dodson - Meisterschule Zeichnen: 48 Lektionen Zum Selbststudium Mit Checklisten Zur Selbstkontrolle (1991)
+    WIP
     - original: [Bert Dodson - Keys to Drawing (1985)](https://annas-archive.gl/search?q=Bert+Dodson+-+Keys+to+Drawing)
     - focuses heavily on seeing, proportion, contour, negative space and translating what you see into marks. It's frequently recommended as a beginner/self-study drawing book.
   - todo translate: [Christopher Hart - Humongous Book of Cartooning (2009)](https://annas-archive.gl/search?q=Christopher+Hart+-+Humongous+Book+of+Cartooning)
@@ -1010,26 +1231,35 @@ german: bücher zum thema selbstorganisation (rote pillen)
       then moves into people, animals, environments, etc.
       It has over 1,000 illustrations and a large exercise section with step-by-step instructions.
   - todo: Die Kunst des Zeichnens - Quick-Start-Block Perspektive
+    WIP
   - todo: Ned Hartley - Zeichne deine eigenen Comics (2026)
+    WIP
   - todo: Die Kunst des Zeichnens - Anatomie, Figuren & Posen
+    WIP
 - [Ronen Steinke - Meinungsfreiheit: Wie Polizei und Justiz unser Grundrecht einschränken, und wie wir es verteidigen (2026)](https://annas-archive.gl/md5/33c01368b266a4b819c5047b66dcc81f)
 - Permakultur
   - [Dorothea Baumjohann - 365 Tage Hochbeet (2021)](https://annas-archive.gl/search?q=Dorothea+Baumjohann+-+365+Tage+Hochbeet&ext=pdf&ext=epub)
   - [Sepp Holzer - Sepp Holzers Permakultur: Praktische Anwendung für Garten, Obst und Landwirtschaft (2004)](https://annas-archive.gl/search?q=Sepp+Holzers+Permakultur)
   - todo: [Silvia Kirsch - Selbstversorger & Einmachen (2020)](https://mygully.com/showthread.php?t=8706514)
+    WIP
   - todo übersetzen: [Looby Macnamara - People and Permaculture (2012)](https://annas-archive.gl/md5/3295b0882892f23444ea9acdf6d8275b)
   - todo: David Holmgren - Permakultur: Gestaltungsprinzipien für zukunftsfähige Lebensweisen (2002)
+    WIP
     - original: [David Holmgren - Permaculture: Principles and Pathways beyond Sustainability (2002)](https://annas-archive.gl/search?q=David+Holmgren+-+Permaculture&lang=en)
 - Gemüsegarten
   - [Joachim Mayer - Das große GU Handbuch Gemüse-Anbauplanung: Das Standardwerk für Selbstversorger - jahrelang reiche Ernte durch gute Planung (2025)](https://annas-archive.gl/search?q=Joachim+Mayer+-+Gem%C3%BCse-Anbauplanung)
   - [Judith Rakers - Homefarming: Selbstversorgung ohne grünen Daumen – Anbau, Pflege und Ernte für Einsteiger (2021)](https://annas-archive.gl/search?q=Judith+Rakers+-+Homefarming)
   - todo: Huw Richards - Hochbeet: Frisches Gemüse das ganze Jahr. Praktischer Ratgeber - vom Bau des Hochbeets bis zur Ernte (2020)
+    WIP
   - todo: Marion Nickig - Das große GU Gartenbuch: Das Standardwerk für jeden Gartenliebhaber zu Pflanzenpflege, Gartengestaltung und Gartenpraxis (2016)
+    WIP
   - [Joachim Mayer - Gartenjahr für Einsteiger: Gartenarbeit leicht gemacht – Tipps für Selbstversorgung und Pflanzenpflege (2015)](https://annas-archive.gl/search?q=Joachim+Mayer+-+Gartenjahr+f%C3%BCr+Einsteiger)
   - todo: Andreas Barlage - Quickfinder Gartenjahr (2017)
   - todo: Doris Kampas - Das unglaubliche Hochbeet. Ernten bis zum Umfallen. Wie Sie ein Hochbeet planen, selber bauen, richtig befüllen, bepflanzen (2019)
+    WIP
   - [Dorothea Baumjohann - 365 Tage Hochbeet: Ernteglück das ganze Jahr | Ganzjährig frisches Gemüse anbauen – Der Garten-Ratgeber mit Tipps und Tricks für Anfänger und Selbstversorger-Profis (2021)](https://annas-archive.gl/search?q=Dorothea+Baumjohann+-+365+Tage+Hochbeet)
   - todo: Mirko Simon - Mein Hochbeet-Jahr: 365 Tage Selbstversorger aus dem eigenen Garten (2022)
+    WIP
 - todo übersetzen: [Eric S. Raymond - The Cathedral and the Bazaar (1999)](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/)
   - todo übersetzen: [Kieran Potts - Release early, release often](https://kieranpotts.com/garden/release-early-release-often)
   - todo übersetzen: [Zack Urlocker, Release Early & Release Often](https://www.infoworld.com/article/2308544/release-early-release-often.html)
@@ -1057,6 +1287,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - original: [Gary Allen - None Dare Call It Conspiracy, Volume 1 (1971)](https://annas-archive.gl/search?q=Gary+Allen+-+None+Dare+Call+It+Conspiracy)
   - original: [Gary Allen - None Dare Call It Conspiracy, Volume 2: Call It Conspiracy (1985)](https://annas-archive.gl/search?q=Gary+Allen+-+Call+It+Conspiracy)
     - todo: Gary Allen - Die Insider: Baumeister Der Neuen Welt Ordnung, Band 2 (1985)
+      WIP
 - [Johannes Jürgenson - Das Gegenteil ist wahr, Band 1](https://annas-archive.gl/search?q=Johannes+J%C3%BCrgenson+-+Das+Gegenteil+ist+wahr)
   - [Johannes Jürgenson - Das Gegenteil ist wahr, Band 2](https://annas-archive.gl/search?q=Johannes+J%C3%BCrgenson+-+Das+Gegenteil+ist+wahr)
 - [Landolf Scherzer - Urlaub für rote Engel: Reportagen. Mit einem Vorwort von Günter Wallraff (2011)](https://annas-archive.gl/search?q=Landolf+Scherzer+-+Urlaub+f%C3%BCr+rote+Engel)
@@ -1092,6 +1323,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
 
 ## todo
 
+FIXME merge into section "books"
+
 - Manova Gegendruck 1-5 (die bücher hab ich schon, ich bin nur zu faul zum scannen...)
 - übersetzen: [Ben Davidson - The Sun, The Earth and The Disaster Cycle (2025)](https://libgen.bz/edition.php?id=208647364) - Polsprung und Sintflut alle 6000 Jahre. Nächster Polsprung etwa ab dem Jahr 2040
 - übersetzen: [John Stockwell - In Search of Enemies: A CIA Story (1978)](https://annas-archive.gl/search?q=John+Stockwell+-+In+Search+of+Enemies)
@@ -1113,11 +1346,13 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - [Ivan Illich](https://de.wikipedia.org/wiki/Ivan_Illich)
   - Ivan Illich - Die Nemesis der Medizin. Die Kritik der Medikalisierung des Lebens (2007)
     - aka: Ivan Illich - Die Nemesis der Medizin. Von den Grenzen des Gesundheitswesens (1977)
+      DONE
     - aka: Ivan Illich - Die Enteignung der Gesundheit – Medical Nemesis (1975)
 - [Matt Groening - Life in Hell (1977-2012)](https://en.wikipedia.org/wiki/Life_in_Hell#Books)
   (Matt Groening - Leben in der Hölle)
   - Matt Groening - Love Is Hell (1984)
     - Matt Groening - Liebe ist die Hölle
+      WIP
   - Matt Groening - Work Is Hell (1986)
     - [Matt Groening - Arbeit ist die Hölle (1990)](https://github.com/milahu/matt-groening-arbeit-ist-die-hoelle-1990)
   - [Matt Groening - School Is Hell (1987)](https://annas-archive.gl/md5/99fbd1d4d91e5302ae70f1fa9050539c)
@@ -1143,14 +1378,22 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - übersetzen: [A.J.P. Taylor - Origins of the Second World War (1961)](https://annas-archive.gl/search?q=Taylor+Origins+of+the+Second+World+War)
   - [Epiktet - Encheiridion (180) (Handbuch der Moral) (Handbüchlein der Moral)](https://annas-archive.gl/search?q=Epiktet+Moral)
     ([wikipedia](https://de.wikipedia.org/wiki/Enchiridion_des_Epiktet#Übersetzungen_und_Kommentare))
+    - FIXME move up
   - [Mark Aurel - Selbstbetrachtungen (180) (Meditationen)](https://annas-archive.gl/search?q=Mark+Aurel+Selbstbetrachtungen)
     ([wikipedia](https://de.wikipedia.org/wiki/Selbstbetrachtungen#Textausgaben,_Übersetzungen,_Kommentare))
+    - FIXME move up
   - Ezra Pound - ABC des Lesens (1934)
     (Ezra Pound - ABC of Reading (1934))
+    - done:
+      - [Ezra Pound - ABC des Lesens (2020)](https://github.com/milahu/ezra-pound-abc-des-lesens-2020)
+        - [Ezra Pound - Wort und Weise: motz el son (1971)](https://annas-archive.gl/md5/fd2ba26ad531c618672b754bd6de5299)
+          - Ezra Pound - Leseplan
+            - original: [Ezra Pound - How To Read (1931)](https://annas-archive.gl/md5/7f9fbc85f7731aa7827fc806227458db)
   - [Kenneth Clark - Glorie des Abendlandes: Von den Gedanken, Bauten, Büchern, Kunstwerken und Genies unserer Zivilisation (1977)](https://annas-archive.gl/md5/837e16c57f9b29dac09db4bd964494bd)
     ([Kenneth Clark - Civilisation: A Personal View (1969)](https://annas-archive.gl/search?q=Kenneth+Clark+Civilisation+A+Personal+View))
     ([wikipedia](https://de.wikipedia.org/wiki/Civilisation:_A_Personal_View))
     ([english documentary](https://www.youtube.com/results?search_query=Kenneth+Clark+Civilisation))
+    - FIXME move up
   - [Joseph de Maistre - Werke. Herausgegeben von Moriz Lieber - Band 1: Vom Papst. Erster Band (1822)](https://archive.org/details/11118971bsb)
     (Jack Lively - The Works of Joseph de Maistre (1971))
     ([wikisource](https://de.wikisource.org/wiki/Joseph_de_Maistre))
@@ -1160,15 +1403,21 @@ german: bücher zum thema selbstorganisation (rote pillen)
         ([v2](https://archive.org/details/11760961bsb))
       - [Joseph de Maistre - Werke. Herausgegeben von Moriz Lieber - Band 5: Abendstunden zu St. Petersburg, oder Gespräche über das Walten der göttlichen Vorsicht in zeitlichen Dingen, mit einem Anhang über die Opfer. Zweiter Theil (1825)](https://libgen.bz/file.php?md5=da1a127862877bdca42fb1f025d1505c)
         - todo change URL slug: https://archive.org/details/11118975bsb
+    - FIXME move up
   - [T. S. Eliot - Vier Quartette (2021)](https://github.com/milahu/ts-eliot-vier-quartette-2021)
+    - FIXME move up
   - [T.S. Eliot - Beiträge zum Begriff der Kultur (1949)](https://github.com/milahu/ts-eliot-begriff-der-kultur-1949)
+    - FIXME move up
   - [Katechismus der katholischen Lehre des heiligen Papst Pius X. (2015)](https://github.com/milahu/katechismus-papst-pius-x-2015)
+    - FIXME move up
 - übersetzen: [The Corbett Report - They Don't Want You To Read](https://www.youtube.com/watch?v=wcOj0NYXgXs)
   - [Thomas Paine - Gesunder Menschenverstand (Common Sense) (1776)](https://annas-archive.gl/md5/351dde6addb113386a0cdce9df5de954)
+    - FIXME move up
 - übersetzen: Saul D. Alinsky - Rules for Radicals: A Pragmatic Primer for Realistic Radicals (1971)
   - übersetzen: Jeff Hedgpeth - Rules for Radicals Defeated: A Practical Guide for Defeating Obama/Alinsky Tactics (2012)
   - übersetzen: Christopher G. Adamo - Rules for Defeating Radicals: Countering the Alinsky Strategy in Politics and Culture (2019)
   - übersetzen: Michael Master - Rules for Conservatives: A Response to Rules for Radicals by Saul Alinsky (2012)
+- FIXME move up...
 - [Oswald Spengler - Der Untergang des Abendlandes, Erster Band: Gestalt und Wirklichkeit (1918)](https://annas-archive.gl/search?q=Oswald+Spengler+Der+Untergang+des+Abendlandes+Erster+Band)
   - [Oswald Spengler - Der Untergang des Abendlandes, Zweiter Band: Welthistorische Perspektiven (1922)](https://annas-archive.gl/search?q=Oswald+Spengler+Der+Untergang+des+Abendlandes+Zweiter+Band)
 - [Tilman Knechtel - Metanoia Magazin Sonderedition: 100 Jahre Krieg gegen Deutschland](https://www.metanoia-magazin.com/sonderedition-100-jahre-krieg-gegen-deutschland-softcoverbuch/ez1282930.2)
@@ -1189,31 +1438,32 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Dario Nardi - Brain-Savvy: Introduction to Cognitive Dynamics (worksheets)](https://radiancehouse.sellfy.store/p/brain-savvy-introduction-to-cognitive-dynamics/)
   - [Dario Nardi - The 64 Subtypes In Depth: All 64 Profiles of Brain-Based Variants of the 16 Types](https://radiancehouse.sellfy.store/p/the-64-subtypes-in-depth/)
 - [Mushroom Cultivation. by Peter Oei](https://unicornbags.com/product/mushroom-cultivation4th-edition/)
-- [André Schmitt - Wer bleibt, verliert - Vermögensschutz & Krisenvorsorge in einer instabilen Welt (2026?)](https://github.com/milahu/andre-schmitt-wer-bleibt-verliert-2026)
-  - [André Schmitt - Mission Mindset (2025)](https://github.com/milahu/andre-schmitt-mission-mindset-2025)
-  - [André Schmitt - Augen Auf! Wie du Gefahr erkennst, bevor sie dich erkennt (2026)](https://github.com/milahu/andre-schmitt-augen-auf-2026)
 - übersetzen: Thomas Szasz - Anti-Freud. Karl Kraus's Criticism of Psychoanalysis and Psychiatry (1990)
 - [Michael Nehls - Die Methusalem-Strategie (2011)](https://www.amazon.de/Die-Methusalem-Strategie-Vermeiden-hindert-gesund/dp/3981404831) ([Hörbuch](cas/btih/86751a4df74a3cdc97965d2381cdc2cf3f490cda.torrent))
 - Gerd Reuther
   - Gerd Reuther - Letzte Tage – Verkannte und vertuschte Todesursachen berühmter Personen (2022)
 - [Tolzin Verlag](https://tolzin-verlag.com/) - Impfgegner (via [Gerd Reuther](https://www.engelsdorfer-verlag.de/Medizin/Allgemeines/Riskanter-Schutz-300-Jahre-Immunisierungsversuche::8471.html))
 - [Werner Wasserberg - Der Staat als Räuberbande: Der Staat ist die größte Gefahr für Ihre Freiheit und Ihren Wohlstand - Band II (2014)](https://shop.tredition.com/booktitle/Der_Staat_als_R%3fuberbande/W-1_36224)
-- Christian Rätsch - Der heilige Hain: Germanische Zauberpflanzen, heilige Bäume und schamanische Rituale (2005)
+- Christian Rätsch
+  - Christian Rätsch - Der heilige Hain: Germanische Zauberpflanzen, heilige Bäume und schamanische Rituale (2005)
   - Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - 140 eur
   - Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - Band 2 - 130 eur
   - Christian Rätsch - Vom Forscher, der auszog, das Zaubern zu lernen (2012)
   - Christian Rätsch - Hanf als Heilmittel (2016)
   - Christian Rätsch - Das Tor zu inneren Räumen (2023)
   - Christian Rätsch - Abgründige Weihnachten (2014)
-  - Christian Rätsch - Ayahuasca (2017)
+  - Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)
+    WIP
   - Christian Rätsch - Zauberpflanze Alraune (2013)
   - Christian Rätsch - Gesänge der Maria Sabina (2015)
   - Christian Rätsch - Psychedelische Tomaten (2017)
   - Christian Rätsch - Maria Sabina (2024)
+- [Helga Baureis – Rendezvous mit Ayahuasca (2014)](https://annas-archive.gl/search?q=Helga+Baureis+%E2%80%93+Rendezvous+mit+Ayahuasca)
 - todo: [Aldous Huxley](https://www.goodreads.com/author/show/3487.Aldous_Huxley)
   - Aldous Huxley - Brave New World (1932)
   - [Aldous Huxley - Die Pforten der Wahrnehmung: Meine Erfahrungen mit Meskalin (1954)](https://annas-archive.gl/md5/4137965797713ca6064ea6285cb70e0f)
     - original: [Aldous Huxley - The Doors of Perception: My experiences with Mescalin (1954)](https://annas-archive.gl/md5/5e4fb135268fb10971bd004219d8a570)
+    - FIXME move up
   - Aldous Huxley - Heaven and Hell
   - Aldous Huxley - Brave New World Revisited (1958)
   - Aldous Huxley - Island (1962)
@@ -1226,14 +1476,15 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Colin Willis - Peyote: The Truth About Peyote: The Ultimate Beginner's Guide to the Peyote Cactus (2015)](https://annas-archive.gl/md5/1dc3c4ff2b41a37edeac7f1f5eabf438)
   - [Colin Willis - Hallucinogens: The Truth About Hallucinogenic Plants: The Ultimate Beginner's Guide to LSD, Peyote, Psilocybin and PCP (2015)](https://annas-archive.gl/md5/f182df7cd33522f65965a51b4130d762)
   - todo: Colin Willis - Magic Mushrooms: The Truth About Psilocybin: An Introductory Guide to Shrooms, Psychedelic Mushrooms (2015)
+    WIP
   - todo: Colin Willis - Psychedelics: The Truth About Psychedelic Drugs: An Introductory Guide to Ayahuasca, LSD, DMT, Entheogens (2015)
   - todo: Colin Willis - DMT: The Truth About Dimethyltryptamine: The Ultimate Beginner's Guide To A Revolutionary Compound (DMT, Psychedelics, Ayahuasca) (2015)
+    WIP
 - Brigitte Hamann - DMSO: Für gesunde Augen und bessere Sehkraft (naturmedizin) (via: anonymousnews)
   - Laurie Capogna - Ernährung für gesunde Augen: Vorbeugen und lindern: Grauer und grüner Star, Makula-Degeneration, Trockenes Auge
 - [DMSO bücher](https://annas-archive.gl/search?q=DMSO&lang=de) (naturmedizin)
 - Simone Janson - Körpersprache: Menschen lesen & verstehen (psychologie)
-- [Ares Verlag - Bücher](https://www.ares-verlag.com/ares-buecher/)
-  - [Ares Verlag - Abendland Magazin](https://www.ares-verlag.com/abendland-einzelhefte/)
+- [Ares Verlag - Abendland Magazin](https://www.ares-verlag.com/abendland-einzelhefte/)
 - todo: [Michel Houellebecq](https://annas-archive.gl/search?q=Michel+Houellebecq&lang=de)
 - todo hörbücher: Michel Houellebecq
   - Michel Houellebecq - Vernichten
@@ -1245,8 +1496,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - todo hörbuch: Thomas Morus - Utopia
 - todo hörbuch: Georg Büchner - Dantons Tod
 - todo? Judith Schalansky - Der Hals der Giraffe
-- todo: André Schmitt - TPC - Total Preparedness Concept: Der Weg zur persönlichen Freiheit - warum "überleben" nicht alles ist (2026)
-- todo: Andre Schmitt - PULK: Wie man als Kollektiv aus dem manipulierten System ausbricht und eine funktionierende Parallelstruktur aufbaut (2026)
 - todo: [Verlag Antaios - Kaplaken](https://antaios.de/gesamtverzeichnis-antaios/reihe-kaplaken/) - eine geistige Zulage für Selbstdenker: wegweisende Texte in handlichem Format
 - todo: [Kai Homilius Verlag](https://www.kai-homilius-verlag.de/)
 
@@ -1267,6 +1516,10 @@ weil die meiste musik ist scheisse,
 weil die meisten hörbücher sind scheisse,
 ...
 weil die unzensierten rohdaten sind versteckt in büchern
+
+weil "sag mir welche bücher du liest, und ich sag dir wer du bist"
+
+weil copyright ist eine form von zensur, und zensur ist immer falsch
 
 als werbung für mein eigenes buch:
 [Pallas. Wer sind meine Freunde. Gruppenaufbau nach Persönlichkeitstyp](https://milahu.github.io/alchi/src/whoaremyfriends/wersindmeinefreunde.html)
