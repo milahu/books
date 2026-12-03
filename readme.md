@@ -1092,8 +1092,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Alain de Benoist - Heide sein: Zu einem Neuanfang. Die europäische Glaubensalternative (2016)](https://annas-archive.gl/md5/e88f12e940c0b5f85bcf2935a5e30c9e)
   - [Alain de Benoist - Aufstand der Kulturen - Europäisches Manifest für das 21. Jahrhundert (2015)](https://annas-archive.gl/md5/8dbf851fe1c1f61b7fe81d9a25ce1e4a)
   - [Alain de Benoist - Welche Religion für Europa? Ein Gespräch über die religiöse Identität der Völker Europas (1992)](https://annas-archive.gl/md5/977b46253ddd5ea2e859d4a8ce6cd45b)
-  - todo: Alain de Benoist - Kritik der Menschenrechte: Warum Universalismus und Globalisierung die Freiheit bedrohen (2024)
-    WIP
+  - [Alain de Benoist - Kritik der Menschenrechte: Warum Universalismus und Globalisierung die Freiheit bedrohen (2024)](https://github.com/milahu/alain-de-benoist-kritik-der-menschenrechte-2024)
   - [Niko Paech - Befreiung vom Überfluss (2011)](https://annas-archive.gl/search?q=Niko+Paech++Befreiung+vom+%C3%9Cberfluss)
   - [Volker Mohr - Der Verlust des Ortes (2017)](https://annas-archive.gl/md5/fdf2f4067aea795de830e843481f63fa)
     - In diesem kaplaken über den »Verlust des Ortes« umkreist er die Auswirkungen einer »Perfektion der Technik« ebenso wie die daraus resultierende Entortung des Menschen und Vernutzung aller noch unberührten oder nur organisch in den Dienst genommenen Räume.
