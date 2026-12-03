@@ -1305,6 +1305,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [António Damásio - Im Anfang war das Gefühl: Der biologische Ursprung menschlicher Kultur (2017)](https://libgen.bz/file.php?md5=ffc40bdc2de59a440bcb1cac0d7553ca)
   - [Antonio Damasio - Natürliche Intelligenz und Bewusstsein in Zeiten von KI (2026)](https://libgen.bz/file.php?md5=aba41b8b8b4a2bc89c2b43e4e4075d18)
   - [Daniel Kahneman, António Damásio, Jean-François Marmion - Die Psychologie der Dummheit (2020)](https://libgen.bz/file.php?md5=b8c07ea53fd93fe261f913f5b15e344e)
+- todo übersetzen: [Barbara O'Neill - Self Heal By Design: The Role Of Micro-Organisms For Health (2017)](https://annas-archive.gl/md5/4948de3a9e89399b7bbd38f9de714025)
 
 
 <!-- </books> -->
