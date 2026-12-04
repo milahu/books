@@ -1119,6 +1119,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
       WIP
     - english: C.G. Jung - Psychological Types (1921)
       - [C.G. Jung - Collected Works, Volume 6: Psychological Types](https://jungiancenter.org/wp-content/uploads/2023/09/Vol-6-psychological-types.pdf)
+  - [Sigmund Freud - Das Unbehagen in der Kultur (1930)](https://archive.org/details/DasUnbehagenInDerKultur)
+    - Freud beschreibt einen grundlegenden Konflikt zwischen individuellen Triebbedürfnissen und gesellschaftlicher Ordnung.
+    - Eine Gesellschaft kann das Ausleben aggressiver Impulse einschränken, ohne dass dadurch notwendigerweise die Impulse selbst verschwinden.
+    - In Freuds Modell können diese Impulse unter anderem nach innen gerichtet werden und sich in Schuldgefühlen, Selbstkontrolle und einem strengen Über-Ich manifestieren.
+    - Auch wenn Freuds Triebtheorie heute wissenschaftlich umstritten ist, ist seine Problemstellung deiner sehr ähnlich:
+      Was geschieht mit menschlichen Impulsen, wenn die Zivilisation ihre unmittelbare Auslebung verhindert?
   - [Friedrich Nietzsche - Jenseits von Gut und Böse (1886)](https://archive.org/details/bub_gb_YIURAAAAYAAJ)
   - todo: Howard Gardner - Abschied vom IQ: Die Rahmentheorie der vielfachen Intelligenzen (1991)
     WIP
