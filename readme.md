@@ -405,7 +405,15 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Tilman Knechtel: Die Rockefellers (2015)](https://annas-archive.gl/search?q=Tilman+Knechtel%3A+Die+Rockefellers)
     - todo: print layout
   - [Tilman Knechtel - Schwarzbuch alternative Lügenpresse (2015)](https://github.com/milahu/tilman-knechtel-schwarzbuch-2015)
-  - [Tilman Knechtel - Metanoia Magazin](https://github.com/milahu/metanoia-magazin-scraper) - aka: ExpressZeitung
+  - [Tilman Knechtel - Metanoia Magazin](https://libgen.bz/series.php?id=666183) - aka: ExpressZeitung
+    - [Tilman Knechtel - Metanoia Magazin: 100 Jahre Krieg gegen Deutschland](https://www.metanoia-magazin.com/sonderedition-100-jahre-krieg-gegen-deutschland-softcoverbuch/ez1282930.2)
+      - [Tilman Knechtel - Metanoia Magazin #28: 100 Jahre Krieg gegen Deutschland (Teil 1)](https://libgen.bz/edition.php?id=204836409)
+      - [Tilman Knechtel - Metanoia Magazin #29: 100 Jahre Krieg gegen Deutschland (Teil 2)](https://libgen.bz/edition.php?id=204836410)
+      - [Tilman Knechtel - Metanoia Magazin #30: 100 Jahre Krieg gegen Deutschland (Teil 3)](https://libgen.bz/edition.php?id=204836412)
+    - [Tilman Knechtel - Metanoia Magazin: UNO und EU - Auferstanden aus Ruinen](https://www.metanoia-magazin.com/sonderedition-uno-und-eu-auferstanden-aus-ruinen-softcoverbuch/mm1222324.2)
+      - [Tilman Knechtel - Metanoia Magazin #22: Vereinte Nationen (UN)](https://libgen.bz/edition.php?id=204836400)
+      - [Tilman Knechtel - Metanoia Magazin #23: Die Geschichte der EUdSSR](https://libgen.bz/edition.php?id=204836404)
+      - [Tilman Knechtel - Metanoia Magazin #24: Aufstieg der EU auf den Trümmern Europas](https://libgen.bz/edition.php?id=204836405)
 - [Wolfgang Eggert](https://www.goodreads.com/author/show/983329.Wolfgang_Eggert)
   - [Wolfgang Eggert - Das Komplott (2024) (Trump-Attentat)](https://github.com/milahu/wolfgang-eggert-das-komplott-2024)
   - [Wolfgang Eggert - Das Islamisierungskomplott: Wer spielt gegen Europa? (2020)](https://github.com/milahu/wolfgang-eggert-das-islamisierungskomplott-2020)
@@ -1454,7 +1462,6 @@ FIXME merge into section "books"
 - FIXME move up...
 - [Oswald Spengler - Der Untergang des Abendlandes, Erster Band: Gestalt und Wirklichkeit (1918)](https://annas-archive.gl/search?q=Oswald+Spengler+Der+Untergang+des+Abendlandes+Erster+Band)
   - [Oswald Spengler - Der Untergang des Abendlandes, Zweiter Band: Welthistorische Perspektiven (1922)](https://annas-archive.gl/search?q=Oswald+Spengler+Der+Untergang+des+Abendlandes+Zweiter+Band)
-- [Tilman Knechtel - Metanoia Magazin Sonderedition: 100 Jahre Krieg gegen Deutschland](https://www.metanoia-magazin.com/sonderedition-100-jahre-krieg-gegen-deutschland-softcoverbuch/ez1282930.2)
 - [Tom-Oliver Regenauer - Homo demens. Texte zu Zeitenwende, Technokratie und Korporatismus I (2023)](https://shop.tredition.com/booktitle/HOMO_DEMENS/W-598-821-342)
 - [Tom-Oliver Regenauer - Der Elefant im Raum. Das zweite Jahr "New Normal" unabhängig kommentiert (2022)](https://www.buchkomplizen.de/der-elefant-im-raum.html)
 - [Dario Nardi - 8 Keys to Self-Leadership: From Awareness to Action (2005)](https://radiancehouse.sellfy.store/p/8-keys-to-self-leadership-ebook/)
