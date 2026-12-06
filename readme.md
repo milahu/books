@@ -508,8 +508,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Ivan Illich - Die Nemesis der Medizin: Von den Grenzen des Gesundheitswesens (1977)](https://github.com/milahu/ivan-illich-nemesis-der-medizin-1977)
     - todo: Ivan Illich - Die Nemesis der Medizin. Die Kritik der Medikalisierung des Lebens (2007)
       WIP
-  - todo: Ivan Illich - Vom Recht auf Gemeinheit
-    WIP
+  - [Ivan Illich - Vom Recht auf Gemeinheit (1982)](https://github.com/milahu/ivan-illich-vom-recht-auf-gemeinheit-1982)
   - [Thierry Paquot - Ivan Illich: Denker und Rebell (2017)](https://annas-archive.gl/search?q=Thierry+Paquot+-+Ivan+Illich)
   - todo: Martina Kaller-Dietrich - Ivan Illich
     WIP
