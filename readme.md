@@ -1126,6 +1126,36 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - Auch wenn Freuds Triebtheorie heute wissenschaftlich umstritten ist, ist seine Problemstellung deiner sehr ähnlich:
       Was geschieht mit menschlichen Impulsen, wenn die Zivilisation ihre unmittelbare Auslebung verhindert?
   - [Friedrich Nietzsche - Jenseits von Gut und Böse (1886)](https://archive.org/details/bub_gb_YIURAAAAYAAJ)
+  - [Paul Feyerabend - Wider den Methodenzwang: Skizze einer anarchistischen Erkenntnistheorie (1975)](https://annas-archive.gl/search?q=Paul+Feyerabend+-+Wider+den+Methodenzwang)
+    - Feyerabend geht noch weiter als Popper. Er untersucht, wie selbst die Wissenschaft dogmatisch werden kann, wenn sie bestimmte Denkweisen und Methoden für grundsätzlich unzulässig erklärt.
+    - Sein erkenntnistheoretischer Anarchismus richtet sich gegen die Monopolisierung der Wahrheit.
+  - [Robert Anton Wilson - Der neue Prometheus: Die Evolution unserer Intelligenz (1983)](https://annas-archive.gl/search?q=Robert+Anton+Wilson+-+Der+neue+Prometheus)
+    - Beschäftigt sich mit sogenannten Realitätstunneln: Menschen nehmen die Welt durch ihre erlernten Überzeugungssysteme wahr und verwechseln ihre Modelle mit der Wirklichkeit.
+    - Enthält praktische Übungen, mit denen man die eigenen Überzeugungssysteme experimentell hinterfragen kann. Eher unkonventionelle Philosophie als streng wissenschaftliches Fachbuch.
+  - todo: John Dewey - Die Suche nach Gewissheit (1929)
+    - Dewey untersucht, warum Menschen nach unveränderlichen Wahrheiten suchen, anstatt sich auf die Unsicherheit praktischer Erfahrungen einzulassen.
+    - Er stellt einer Philosophie der Gewissheit eine Philosophie des Handelns, Experimentierens und Lernens gegenüber.
+  - [Thomas S. Kuhn - Die Struktur wissenschaftlicher Revolutionen (1962)](https://annas-archive.gl/md5/e51ac430ad3e723af3b6d07f6eee9540)
+    - Zeigt, dass auch Wissenschaftler innerhalb etablierter Denksysteme arbeiten und dass widersprechende Beobachtungen nicht automatisch zu einer Änderung ihrer Überzeugungen führen.
+    - Damit relativiert Kuhn die einfache Gegenüberstellung von Wissenschaftlern und Religionsanhängern.
+  - [Erich Fromm - Haben oder Sein: Die seelischen Grundlagen einer neuen Gesellschaft (1976)](https://annas-archive.gl/search?q=Erich+Fromm+-+Haben+oder+Sein)
+    - Auch auf Erkenntnis anwendbar: Möchte ein Mensch Wissen und Wahrheit besitzen oder möchte er sich in einem lebendigen Erkenntnisprozess befinden?
+    - Wer seine Überzeugungen als Besitz betrachtet, kann deren Widerlegung als persönlichen Verlust erleben.
+  - [Richard Sennett - Zusammenarbeit: Was unsere Gesellschaft zusammenhält (2012)](https://annas-archive.gl/search?q=Richard+Sennett+-+Zusammenarbeit)
+    - Behandelt ausdrücklich die Fähigkeit, mit Menschen zusammenzuarbeiten, die anders denken, andere Interessen besitzen und andere Wertvorstellungen haben.
+    - Kooperation setzt für Sennett nicht zwingend Konsens voraus. Sie ist eine erlernbare praktische Fähigkeit.
+  - todo: David Bohm - Der Dialog: Das offene Gespräch am Ende der Diskussionen
+    - Wie können Menschen gemeinsam denken, ohne ständig ihre eigenen Überzeugungen verteidigen zu müssen?
+    - Bohm unterscheidet zwischen dem Austausch zur gemeinsamen Erkenntnisgewinnung und der Diskussion als Kampf um die Durchsetzung einer Position.
+  - [Edward de Bono - Six Thinking Hats (1985)](https://annas-archive.gl/search?q=Edward+de+Bono+-+Six+Thinking+Hats)
+    - Entwickelt eine Alternative zum konfrontativen Denken. Statt dass zwei Menschen dauerhaft gegensätzliche Rollen einnehmen, wechseln beide gemeinsam zwischen verschiedenen Denkweisen: Kritik, Kreativität, Emotion, Fakten und Möglichkeiten.
+    - Die Gegensätze werden dadurch zu Werkzeugen statt zu persönlichen Identitäten.
+  - [Martin Buber - Ich und Du (1923)](https://annas-archive.gl/search?q=Martin+Buber+-+Ich+und+Du)
+    - Besonders interessant hinsichtlich deiner Betonung der Zweierbeziehung.
+    - Buber unterscheidet zwischen der unmittelbaren Begegnung zweier Menschen und einer Beziehung, in der der andere lediglich als Objekt, Kategorie oder Vertreter einer Gruppe wahrgenommen wird. Bemerkenswerterweise stammt dieser Ansatz von einem religiösen Philosophen.
+  - todo: Gordon Allport - Die Natur des Vorurteils (1954)
+    - Die Grundlage der sozialpsychologischen Kontakthypothese. Untersucht, unter welchen Bedingungen der persönliche Kontakt zwischen Angehörigen gegensätzlicher Gruppen Vorurteile abbauen kann.
+    - Gemeinsame Ziele, gleichberechtigter Status und tatsächliche Kooperation spielen dabei eine wichtige Rolle.
   - todo: Howard Gardner - Abschied vom IQ: Die Rahmentheorie der vielfachen Intelligenzen (1991)
     WIP
     - original: [Howard Gardner - Frames Of Mind: The Theory Of Multiple Intelligences (1983)](https://annas-archive.gl/search?q=Howard+Gardner+-+Frames+Of+Mind)
