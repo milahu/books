@@ -1013,7 +1013,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
   https://www.kopp-verlag.de/Beziehungen-in-der-Sozialen-Arbeit-lebendig-gestalten.htm?websale8=kopp-verlag&pi=BAE5AD37&ci=%24_AddOn_%24
 - todo: Interne Kommunikation
   https://www.kopp-verlag.de/Interne-Kommunikation.htm?websale8=kopp-verlag&pi=BC0DED47
-- todo: Lehrer-Schüler-Beziehungen konstruktiv gestalten
 - todo: [Psychologie, Soziologie und Pädagogik](https://annas-archive.gl/search?q=Psychologie%2C+Soziologie+und+P%C3%A4dagogik)
 - todo: Soziologie der Persönlichkeit
   https://www.kopp-verlag.de/?query=Soziologie+der+Pers%C3%B6nlichkeit&sid=2212890504ab61b4f8e25f926e0f68&act=search
@@ -1350,6 +1349,51 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Antonio Damasio - Natürliche Intelligenz und Bewusstsein in Zeiten von KI (2026)](https://libgen.bz/file.php?md5=aba41b8b8b4a2bc89c2b43e4e4075d18)
   - [Daniel Kahneman, António Damásio, Jean-François Marmion - Die Psychologie der Dummheit (2020)](https://libgen.bz/file.php?md5=b8c07ea53fd93fe261f913f5b15e344e)
 - todo übersetzen: [Barbara O'Neill - Self Heal By Design: The Role Of Micro-Organisms For Health (2017)](https://annas-archive.gl/md5/4948de3a9e89399b7bbd38f9de714025)
+- Bob Altemeyer
+  - todo übersetzen: [Bob Altemeyer - The Authoritarian Specter (1996)](https://annas-archive.gl/search?q=Bob+Altemeyer+-+The+Authoritarian+Specter)
+  - todo übersetzen: [Bob Altemeyer - The Authoritarians (2006)](https://annas-archive.gl/search?q=Bob+Altemeyer+-+The+Authoritarians)
+- Theodor W. Adorno
+  - [Theodor W. Adorno - Studien zum autoritären Charakter (1950)](https://z-lib.gl/book/jdy6k18Oqr/studien-zum-autorit%C3%A4ren-charakter.html)
+    (todo: compress)
+    - original: [Theodor W. Adorno - The Authoritarian Personality (Studies in Prejudice) (1950)](https://annas-archive.gl/search?q=Adorno+-+The+Authoritarian+Personality)
+- [Jacques Donzelot - The Policing of Families (1977)](https://annas-archive.gl/search?q=Jacques+Donzelot+-+The+Policing+of+Families)
+  - todo: Jacques Donzelot - Die Ordnung der Familie (1977)
+    - ISBN: 3518075187 = https://www.goodreads.com/book/show/69570505
+    - ISBN: 3518577654 = https://www.goodreads.com/book/show/230787406
+  - In The Policing of Families, Jacques Donzelot, a student and colleague of Michel Foucault,
+    offers an account of public intervention in the regulation of family affairs since the eighteenth century,
+    showing how this intervention effected radical changes in the structure of what had traditionally been a private domain.
+    Treating the family as a focal point of multiple social practices and discourses,
+    Donzelot examines the role of philanthropy, social work, compulsory mass education, and psychiatry
+    in the control of family life and describes the transformation of mothers into agents of the state.
+    Donzelot also provides a critique of Marxist, psychoanalytic, and feminist conceptions of the family
+    and shows how the policies of the state and the professions molded working-class and middle-class families in quite different ways.
+- Jacques Rancière
+  - [Jacques Rancière - Der Unwissende Lehrmeister: Fünf Lektionen Über Die Intellektuelle Emanzipation (1987)](https://annas-archive.gl/md5/bf7876678217f297569f9599c810d381)
+    - original: [Jacques Rancière - Le maître ignorant: Cinq leçons sur l'émancipation intellectuelle (1987)](https://annas-archive.gl/search?q=Jacques+Ranci%C3%A8re+-+Le+ma%C3%AEtre+ignorant)
+    - english: [Jacques Rancière - The Ignorant Schoolmaster: Five Lessons in Intellectual Emancipation (1987)](https://annas-archive.gl/search?q=Jacques+Ranci%C3%A8re+-+The+Ignorant+Schoolmaster)
+- [Judge, Bono, Ilies, Gerhardt - Personality and leadership: A qualitative and quantitative review (2002)](https://sci-hub.ru/https://doi.org/10.1037/0021-9010.87.4.765)
+  - This article provides a qualitative review of the trait perspective in leadership research, followed by a meta-analysis.
+    The authors used the 5-factor model as an organizing framework and meta-analyzed 222 correlations from 73 samples.
+    Overall, the correlations with leadership were Neuroticism=-.24, Extraversion=.31, Openness to Experience=.24, Agreeableness=.08, and Conscientiousness=.28.
+    Results indicated that the relations of Neuroticism, Extraversion, Openness to Experience, and Conscientiousness with leadership generalized in that more than 90% of the individual correlations were greater than 0.
+    Extraversion was the most consistent correlate of leadership across study settings and leadership criteria (leader emergence and leadership effectiveness).
+    Overall, the 5-factor model had a multiple correlation of .48 with leadership, indicating strong support for the leader trait perspective when traits are organized according to the 5-factor model.
+- Abraham H. Maslow
+  - [Abraham H. Maslow - Motivation und Persönlichkeit (1954)](https://annas-archive.gl/md5/bd1c0e788e86932cab47581c389f900c)
+    - original: [Abraham H. Maslow - Motivation and Personality (1954)](https://annas-archive.gl/search?q=Maslow+-+Motivation+and+Personality&lang=en)
+- Arno Gruen
+  - todo: Arno Gruen - Der Wahnsinn der Normalität: Realismus als Krankheit. Eine Theorie zur menschlichen Destruktivität (1987)
+    - english: [Arno Gruen - The Insanity of Normality: Realism As Sickness. Toward Understanding Human Destructiveness (1987)](https://annas-archive.gl/md5/17c5c0abd793b343703ab61e4141d8ea)
+    - turkish: [Arno Gruen - Normalliğin Deliliği (1987)](https://annas-archive.gl/md5/73373524725e1a176d303fbab7c1b085)
+  - [Arno Gruen - Der Verrat am Selbst: Die Angst vor Autonomie bei Mann und Frau (1984)](https://annas-archive.gl/md5/21eb494e3cd1c26dacd32701a2128d21)
+    - english: [Arno Gruen - The betrayal of the self: The fear of autonomy in men and women (1984)](https://annas-archive.gl/search?q=Arno+Gruen+-+The+betrayal+of+the+self)
+- [Kolja Spöri - Ich habe überlebt: Auf Wahrheitssuche in den gefährlichsten Gebieten der Welt (2025)](https://github.com/milahu/kolja-spoeri-ich-habe-ueberlebt-2025)
+- [Virginia Satir - Das Satir-Modell: Familientherapie und ihre Erweiterung (1995)](https://github.com/milahu/virginia-satir-das-satir-modell-1995)
+- [Arne Kühn - Lehrer-Schüler-Beziehungen konstruktiv gestalten: Erfolgreicher Umgang mit Verhaltensauffälligkeiten (2018)](https://github.com/milahu/arne-kuehn-lehrer-schueler-beziehungen-konstruktiv-gestalten-2018)
+- [Rolf Peter Sieferle - Fortschritte der Naturzerstörung (1988)](https://github.com/milahu/rolf-peter-sieferle-fortschritte-der-naturzerstoerung-1988)
+- [Colin Willis - Magic Mushrooms: The Truth About Psilocybin: An Introductory Guide to Shrooms, Psychedelic Mushrooms, And The Full Effects (2015)](https://github.com/milahu/colin-willis-magic-mushrooms-2015)
+
 
 
 <!-- </books> -->
