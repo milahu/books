@@ -1410,6 +1410,18 @@ german: bücher zum thema selbstorganisation (rote pillen)
         - He was addressing young theology graduates — effectively encouraging the next generation of prophets. He opposed the idea that spiritual authority should depend on submission to historical geniuses.
     - Emerson explicitly criticizes religions that treat revelation as something that happened in the distant past. He encourages a new generation of spiritual teachers to speak from their own experiences.
   - [Brooks Atkinson - The Complete Essays and Other Writings of Ralph Waldo Emerson (1940)](https://annas-archive.gl/search?q=Brooks+Atkinson+-+The+Complete+Essays+and+Other+Writings+of+Ralph+Waldo+Emerson)
+- [George Fox](https://www.goodreads.com/author/show/137677.George_Fox)
+  - about
+    - The founder of Quakerism challenged the monopoly of professional clergy over religious revelation.
+    - Quakerism, particularly its unprogrammed traditions, offers an interesting practical implementation of distributed prophecy:
+      - Anyone may receive spiritual insight.
+      - Ordinary members may speak during worship.
+      - Divine guidance is not necessarily restricted to ancient scriptures.
+      - Communities collectively discern the value of new insights.
+      - Spiritual authority does not necessarily require an official priesthood.
+    - This comes closer to your neighborhood-based model than centralized prophetic religions do.
+  - [Rufus Matthew Jones - The Journal of George Fox (1924)](https://annas-archive.gl/search?q=The+Journal+of+George+Fox)
+  - [George Fox - Tagebuch (1950)](https://annas-archive.gl/md5/42ac0df77d1e822a2e4f40d6f4433186)
 
 
 
