@@ -1135,6 +1135,10 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - Auch wenn Freuds Triebtheorie heute wissenschaftlich umstritten ist, ist seine Problemstellung deiner sehr ähnlich:
       Was geschieht mit menschlichen Impulsen, wenn die Zivilisation ihre unmittelbare Auslebung verhindert?
   - [Friedrich Nietzsche - Jenseits von Gut und Böse (1886)](https://archive.org/details/bub_gb_YIURAAAAYAAJ)
+    - [Friedrich Nietzsche - Also sprach Zarathustra (1883)](https://annas-archive.gl/search?q=Friedrich+Nietzsche+-+Also+sprach+Zarathustra)
+      (todo: audiobook)
+      - english: [Friedrich Nietzsche - Thus Spoke Zarathustra (1883)](https://annas-archive.gl/search?q=Friedrich+Nietzsche+-+Thus+Spoke+Zarathustra)
+        (todo: audiobook)
   - [Paul Feyerabend - Wider den Methodenzwang: Skizze einer anarchistischen Erkenntnistheorie (1975)](https://annas-archive.gl/search?q=Paul+Feyerabend+-+Wider+den+Methodenzwang)
     - Feyerabend geht noch weiter als Popper. Er untersucht, wie selbst die Wissenschaft dogmatisch werden kann, wenn sie bestimmte Denkweisen und Methoden für grundsätzlich unzulässig erklärt.
     - Sein erkenntnistheoretischer Anarchismus richtet sich gegen die Monopolisierung der Wahrheit.
