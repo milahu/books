@@ -1422,6 +1422,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - This comes closer to your neighborhood-based model than centralized prophetic religions do.
   - [Rufus Matthew Jones - The Journal of George Fox (1924)](https://annas-archive.gl/search?q=The+Journal+of+George+Fox)
   - [George Fox - Tagebuch (1950)](https://annas-archive.gl/md5/42ac0df77d1e822a2e4f40d6f4433186)
+- [David L. Miller - The New Polytheism: Rebirth of the Gods and Goddesses (2021)](https://annas-archive.gl/search?q=David+L.+Miller+-+The+New+Polytheism)
+  - todo übersetzen: David L. Miller - Der neue Polytheismus: Wiedergeburt der Götter und Göttinnen (2021)
+  - about
+    - Explores polytheism as a way of understanding the plurality of human experiences, values and perspectives.
+    - Instead of assuming that one universal system must govern every aspect of life, polytheistic thinking allows different principles and authorities to coexist.
+    - Applied to your idea, different neighborhoods could develop different prophetic traditions without necessarily declaring one another heretical.
 
 
 
