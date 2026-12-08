@@ -1495,6 +1495,11 @@ german: bücher zum thema selbstorganisation (rote pillen)
         - This provides a justification for institutionalizing heresy: every generation needs people who challenge established doctrines, including doctrines that happen to be correct.
 - [James Mustich - 1000 Books to Read Before You Die: A Life-Changing List (2018)](https://annas-archive.gl/search?q=James+Mustich+-+Books+to+Read+Before+You+Die)
   - todo übersetzen: James Mustich - 1000 Bücher zum Lesen bevor du stirbst: Eine lebensverändernde Liste (2018)
+- [Paul Kingsnorth - Dunkle Ökologie (2025)](https://github.com/milahu/paul-kingsnorth-dunkle-oekologie-2025)
+- [Richard Heinberg - Jenseits des Scheitelpunkts: Aufbruch in das Jahrhundert der Ressourcenerschöpfung (2012)](https://github.com/milahu/richard-heinberg-jenseits-des-scheitelpunkts-2012)
+- [Benedikt Kaiser - Der Hegemonie entgegen: Gramsci, Metapolitik und Neue Rechte (2026)](https://github.com/milahu/benedikt-kaiser-der-hegemonie-entgegen-2026)
+- [Michael Beleites - Dorf-Ethos: Für eine bodenständige Moral (2025)](https://github.com/milahu/michael-beleites-dorf-ethos-2025)
+- [Niccolò Machiavelli - Der Fürst (Übersetzung von Rudolf Zorn) (2016)](https://github.com/milahu/machiavelli-der-fuerst-rudolf-zorn-2016)
 
 
 
