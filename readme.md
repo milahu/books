@@ -1500,6 +1500,11 @@ german: bücher zum thema selbstorganisation (rote pillen)
 - [Benedikt Kaiser - Der Hegemonie entgegen: Gramsci, Metapolitik und Neue Rechte (2026)](https://github.com/milahu/benedikt-kaiser-der-hegemonie-entgegen-2026)
 - [Michael Beleites - Dorf-Ethos: Für eine bodenständige Moral (2025)](https://github.com/milahu/michael-beleites-dorf-ethos-2025)
 - [Niccolò Machiavelli - Der Fürst (Übersetzung von Rudolf Zorn) (2016)](https://github.com/milahu/machiavelli-der-fuerst-rudolf-zorn-2016)
+- [Joost A. M. Meerloo](https://www.goodreads.com/author/show/5609700.Joost_A_M_Meerloo)
+  - [Joost A. M. Meerloo - The Rape of the Mind: The Psychology of Thought Control, Menticide, and Brainwashing (1956)](https://annas-archive.gl/search?q=Meerloo+-+The+Rape+of+the+Mind)
+    (via: Michael Yon)
+    - analysis of brainwashing techniques and thought control in totalitarian states
+    - todo übersetzen: Joost A. M. Meerloo - Die Vergewaltigung des Geistes: Die Psychologie der Gedankenkontrolle, des geistigen Mordes und der Gehirnwäsche (1956)
 
 
 
