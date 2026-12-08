@@ -1428,6 +1428,56 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - Explores polytheism as a way of understanding the plurality of human experiences, values and perspectives.
     - Instead of assuming that one universal system must govern every aspect of life, polytheistic thinking allows different principles and authorities to coexist.
     - Applied to your idea, different neighborhoods could develop different prophetic traditions without necessarily declaring one another heretical.
+- [Odo Marquard](https://www.goodreads.com/author/show/175941.Odo_Marquard)
+  - [Odo Marquard - Abschied vom Prinzipiellen (1981)](https://annas-archive.gl/md5/0b377d84f46f8cad13e70231604298cd)
+    - chapter: Odo Marquard - Lob des Polytheismus: Über Monomythie und Polymythie (1978)
+    - english: [Odo Marquard - Farewell to Matters of Principle (1981)](https://annas-archive.gl/search?q=Odo+Marquard+-+Farewell+to+Matters+of+Principle)
+      - chapter: Odo Marquard - In Praise of Polytheism: On Monomythical and Polymythical Thinking (1978)
+        - Marquard defends a plurality of myths and narratives against the domination of a single authoritative worldview.
+        - His philosophical polytheism is closely connected to the division of power: multiple competing narratives can protect individuals against the tyranny of one absolute narrative.
+        - This is especially relevant if you understand prophets as competing producers of meaning rather than infallible messengers of supernatural beings.
+  - [Odo Marquard - Apologie des Zufälligen (1986)](https://annas-archive.gl/search?q=Odo+Marquard+-+Apologie+des+Zuf%C3%A4lligen&lang=de)
+    - english: [Odo Marquard - In Defense of the Accidental (1986)](https://annas-archive.gl/search?q=Odo+Marquard+-+In+Defense+of+the+Accidental)
+  - [Odo Marquard - Zeitalter der Weltfremdheit? Drei Essays (2022)](https://libgen.bz/file.php?md5=23d560ad5ebd6c5adc5001dac33a5874)
+    - todo translate: Odo Marquard - Age of Dissociation? Three essays (2022)
+    - about
+      - Odo Marquards (1928–2015) Essays sind auf anregende Weise zeitlos:
+        Sie schließen aber zugleich nahtlos an gegenwärtige Debatten an und schaffen mit wohltuender Distanz Klarheit.
+        Der Band versammelt drei Texte:
+        - In »Plädoyer für die Einsamkeitsfähigkeit« widmet Marquard sich dem Problem,
+          dass es so vielen an der Fähigkeit mangelt, mit Einsamkeit adäquat umzugehen.
+        - In »Diätetik der Sinnerwartung« zeigt er,
+          dass vor allem ein übermäßiger Sinnanspruch für die allgegenwärtige Sinnverlustklage verantwortlich ist.
+        - Der titelgebende Essay schließlich ("Zeitalter der Weltfremdheit?")
+          nimmt eine Analyse von gegenwärtigen Verschwörungsideologien vorweg.
+  - [Odo Marquard - Zukunft braucht Herkunft (2003)](https://annas-archive.gl/md5/b9b3166161ae2b4a34c1a0aff1e764a8)
+    - todo translate: Odo Marquard - Future needs Origin (2003)
+  - [Odo Marquard - Schwierigkeiten mit der Geschichtsphilosophie (1982)](https://annas-archive.gl/md5/7243acdbe4245cf5a08d8ef40a26f1a7)
+    - todo translate: Odo Marquard - Difficulties with the Philosophy of History (1982)
+  - [Odo Marquard - Skepsis und Zustimmung (1994)](https://annas-archive.gl/md5/0e5714a5034883e09a24c93987c931ae)
+    - todo translate: Odo Marquard - Skepticism and Consent (1994)
+      - aka: Odo Marquard - Skepticism and Agreement (1994)
+      - aka: Odo Marquard - Skepticism and Approval (1994)
+  - [Odo Marquard - Glück im Unglück: Philosophische Überlegungen (1995)](https://annas-archive.gl/md5/fe4f1dd4add39a448de5674e991bd8cb)
+    - todo translate: Odo Marquard - Fortune in misfortune: Philosophical reflections (1995)
+  - [Odo Marquard - Skepsis in der Moderne: Philosophische Studien (2007)](https://annas-archive.gl/md5/c91f7db5a050789aa6bdb0937129a12c)
+    - todo translate: Odo Marquard - Skepticism in Modernity: Philosophical Studies (2007)
+  - todo: Odo Marquard - Der Einzelne: Vorlesungen zur Existenzphilosophie (2013)
+    WIP
+  - todo: [Odo Marquard - Endlichkeitsphilosophisches: Über das Altern (2021)](https://annas-archive.gl/md5/e127d03f2147e1b0fad0fcf4fc54637d)
+    - todo translate: Odo Marquard - Philosophy of the Finite: On growing old (2021)
+      - aka: Odo Marquard - Philosophy of Finitude: On Aging (2021)
+  - [Odo Marquard - Philosophie des Stattdessen: Studien (2000)](https://annas-archive.gl/md5/c11b9186ea6668d5b403bc6e199c905b)
+    - todo translate: Odo Marquard - Philosophy of the Instead: Studies (2000)
+  - todo: Odo Marquard - Transzendentaler Idealismus, Romantische Naturphilosophie, Psychoanalyse (1987)
+  - todo: Odo Marquard - Individuum und Gewaltenteilung: Philosophische Studien (2004)
+  - todo: Odo Marquard - Einheit und Vielheit. Kongress für Philosophie, Giessen, 1987 (1995)
+  - todo: Odo Marquard - Skeptische Methode Im Blick Auf Kant (1958)
+  - todo: Odo Marquard - Identität (Poetik Und Hermeneutik 8, 1976)
+  - todo: Odo Marquard - Krise der Erwartung, Stunde der Erfahrung: Zur ästhetischen Kompensation des modernen Erfahrungsverlustes (Konstanzer Universitätsreden) (1982)
+  - todo: Odo Marquard - Theodizeemotive in Fichtes früher Wissenschaftslehre: Rede anlässlich der Ehrenpromotion an der Philosophischen Fakultät der Friedrich-Schiller-Universität Jena. Laudatio Hans Robert Jauss (1994)
+  - todo: Odo Marquard - Kontingenz (Poetik Und Hermeneutik 17) (1998)
+  - todo: Rüdiger Bubner, Friedrich Kambartel, Hans Lenk, Odo Marquard, Robert Spaemann - Wozu Philosophie? Stellungnahmen Eines Arbeitskreises (1978)
 
 
 
