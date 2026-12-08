@@ -1478,6 +1478,14 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Odo Marquard - Theodizeemotive in Fichtes früher Wissenschaftslehre: Rede anlässlich der Ehrenpromotion an der Philosophischen Fakultät der Friedrich-Schiller-Universität Jena. Laudatio Hans Robert Jauss (1994)
   - todo: Odo Marquard - Kontingenz (Poetik Und Hermeneutik 17) (1998)
   - todo: Rüdiger Bubner, Friedrich Kambartel, Hans Lenk, Odo Marquard, Robert Spaemann - Wozu Philosophie? Stellungnahmen Eines Arbeitskreises (1978)
+- Max Weber
+  - [Max Weber - Wirtschaft und Gesellschaft: Grundriss der Verstehenden Soziologie (1921)](https://annas-archive.gl/search?q=Max+Weber+-+Wirtschaft+und+Gesellschaft&lang=de)
+    - english: [Max Weber - Economy and Society: An Outline of Interpretive Sociology (1921)](https://annas-archive.gl/search?q=Max+Weber+-+Economy+and+Society&lang=en)
+    - about
+      - Weber examines almost exactly your question: Who will continue the work when the prophet dies?
+      - He identifies several mechanisms for transferring charismatic authority, including searching for a qualified successor, revelation, designation by the previous leader, hereditary succession and transferring authority to an official position.
+      - He also describes how revolutionary religious movements gradually become bureaucratic institutions after their founders die.
+      - Weber provides the sociological vocabulary for the institutional problem you are trying to solve.
 
 
 
