@@ -1493,6 +1493,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
         - Mill argues that even a true belief becomes intellectually sterile when people are no longer permitted to challenge it.
         - Without opposition, a living truth can degenerate into a dead dogma.
         - This provides a justification for institutionalizing heresy: every generation needs people who challenge established doctrines, including doctrines that happen to be correct.
+- [James Mustich - 1000 Books to Read Before You Die: A Life-Changing List (2018)](https://annas-archive.gl/search?q=James+Mustich+-+Books+to+Read+Before+You+Die)
+  - todo übersetzen: James Mustich - 1000 Bücher zum Lesen bevor du stirbst: Eine lebensverändernde Liste (2018)
 
 
 
