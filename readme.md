@@ -1486,6 +1486,13 @@ german: bücher zum thema selbstorganisation (rote pillen)
       - He identifies several mechanisms for transferring charismatic authority, including searching for a qualified successor, revelation, designation by the previous leader, hereditary succession and transferring authority to an official position.
       - He also describes how revolutionary religious movements gradually become bureaucratic institutions after their founders die.
       - Weber provides the sociological vocabulary for the institutional problem you are trying to solve.
+- John Stuart Mill
+  - [John Stuart Mill - Über die Freiheit (1859)](https://annas-archive.gl/search?q=John+Stuart+Mill+-+%C3%9Cber+die+Freiheit)
+    - original: [John Stuart Mill - On Liberty (1859)](https://annas-archive.gl/search?q=John+Stuart+Mill+-+On+Liberty)
+      - chapter 2: Of the Liberty of Thought and Discussion
+        - Mill argues that even a true belief becomes intellectually sterile when people are no longer permitted to challenge it.
+        - Without opposition, a living truth can degenerate into a dead dogma.
+        - This provides a justification for institutionalizing heresy: every generation needs people who challenge established doctrines, including doctrines that happen to be correct.
 
 
 
