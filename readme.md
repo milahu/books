@@ -568,6 +568,14 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Stanislav Grof - Human Survival and Consciousness Evolution (SUNY series in Transpersonal and Humanistic Psychology)
   - todo: Stanislav Grof - Revision der Psychologie: Das Erbe eines halben Jahrhunderts Bewusstseinsforschung
   - todo: Stanislav Grof - Spiritual Emergency: When Personal Transformation Becomes a Crisis (New Consciousness Reader) by Stanislav Grof (1989)
+- [Mike Jay - Mescaline: A Global History of the First Psychedelic (2019)](https://annas-archive.gl/search?q=Mike+Jay+-+Mescaline)
+  - todo übersetzen: Mike Jay - Meskalin: Eine globale Geschichte vom ersten Psychedelikum (2019)
+- [Ernst Jünger - Annäherungen: Drogen und Rausch (1970)](https://annas-archive.gl/search?q=Ernst+J%C3%BCnger+-+Ann%C3%A4herungen%3A+Drogen+und+Rausch)
+  - english: [Ernst Jünger - Approaches: Drugs and Altered States (1970)](https://annas-archive.gl/search?q=Ernst+J%C3%BCnger+-+Approaches%3A+Drugs+and+Altered+States)
+- [Heinrich Klüver - Mescal and Mechanisms of Hallucinations (1966)](https://annas-archive.gl/search?q=Heinrich+Kl%C3%BCver+-+Mescal+and+Mechanisms+of+Hallucinations)
+  - [A form constant is one of several geometric patterns which are recurringly observed during hypnagogia, hallucinations and altered states of consciousness.](https://en.wikipedia.org/wiki/Form_constant)
+    - In 1926, Heinrich Klüver systematically studied the effects of mescaline (peyote) on the subjective experiences of its users.
+  - todo übersetzen: Heinrich Klüver - Mescal und die Mechanismen von Halluzinationen (1966)
 - [Dario Nardi - Neuroscience of Personality: Brain-Savvy Insights for All Types of People](https://annas-archive.gl/md5/be9e04d954aab875e2e9194c378f4c66)
   - https://annas-archive.gl/md5/52ebb09a0f6406107e41dfe84349b19e
   - [Dario Nardi, Linda V. Berens - The Sixteen personality types: Descriptions for self-discovery](https://annas-archive.gl/md5/b41fd87a169cc110cc220eba94c9859d)
