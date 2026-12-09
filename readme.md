@@ -541,6 +541,33 @@ german: bücher zum thema selbstorganisation (rote pillen)
     [5-MeO-DIPT = Foxy](https://psychonautwiki.org/wiki/5-MeO-DIPT),
     [5-MeO-MiPT = Moxy](https://psychonautwiki.org/wiki/5-MeO-MiPT),
     ...)
+- [Stanislav Grof](https://www.goodreads.com/author/show/16010.Stanislav_Grof)
+  - Stanislav Grof is known for his early studies of LSD and its effects on the psyche—the field of psychedelic psychotherapy. Building on his observations while conducting LSD research and on Otto Rank's theory of birth trauma, Grof constructed a theoretical framework for pre- and perinatal psychology and transpersonal psychology in which LSD trips and other powerfully emotional experiences were mapped onto one's early fetal and neonatal experiences. Over time, this theory developed into an in-depth "cartography" of the deep human psyche.
+  - todo: Stanislav Grof - The Holotropic Mind: The Three Levels of Human Consciousness and How They Shape Our Lives
+  - todo: Stanislav Grof - Holotropic Breathwork: A New Approach to Self-Exploration and Therapy
+  - todo: Stanislav Grof - The Cosmic Game: Explorations of the Frontiers of Human Consciousness
+  - todo: Stanislav Grof - Realms of the Human Unconscious: Observations from LSD Research
+  - todo: Stanislav Grof - When the Impossible Happens: Adventures in Non-ordinary Realities
+  - todo: Stanislav Grof - Spiritual Emergency: When Personal Transformation Becomes Crisis
+  - todo: Stanislav Grof - Beyond the Brain: Birth, Death, and Transcendence in Psychotherapy
+  - todo: Stanislav Grof - LSD Psychotherapy: The Healing Potential of Psychedelic Medicine
+  - todo: Stanislav Grof - Psychology of the Future: Lessons from Modern Consciousness Research
+  - todo: Stanislav Grof - LSD: Doorway to the Numinous: The Groundbreaking Psychedelic Research into Realms of the Human Unconscious
+  - todo: Stanislav Grof - The Way of the Psychonaut Volume One: Encyclopedia for Inner Journeys
+  - todo: Stanislav Grof - The Adventure of Self-Discovery: Dimensions of Consciousness and New Perspectives in Psychotherapy and Inner Exploration
+  - todo: Stanislav Grof - The Ultimate Journey: Consciousness and the Mystery of Death
+  - todo: Stanislav Grof - The Way of the Psychonaut Volume Two: Encyclopedia for Inner Journeys
+  - todo: Stanislav Grof - Healing Our Deepest Wounds - The Holotropic Paradigm Shift
+  - todo: Stanislav Grof - The Human Encounter With Death
+  - todo: Stanislav Grof - Books of the Dead: Manuals for Living and Dying
+  - todo: Stanislav Grof - Beyond Death: The Gates of Consciousness
+  - todo: Stanislav Grof - Psychoactive Sacramentals: Essays on Entheogens and Religion (The CSP Entheogen Project Series, 3)
+  - todo: Stanislav Grof - Ancient wisdom and modern science
+  - todo: Stanislav Grof - Modern Consciousness Research and the Understanding of Art: Including The Visionary World of H.R. Giger
+  - todo: Stanislav Grof - H.R. GIGER and the Zeitgeist of the Twentieth Century
+  - todo: Stanislav Grof - Human Survival and Consciousness Evolution (SUNY series in Transpersonal and Humanistic Psychology)
+  - todo: Stanislav Grof - Revision der Psychologie: Das Erbe eines halben Jahrhunderts Bewusstseinsforschung
+  - todo: Stanislav Grof - Spiritual Emergency: When Personal Transformation Becomes a Crisis (New Consciousness Reader) by Stanislav Grof (1989)
 - [Dario Nardi - Neuroscience of Personality: Brain-Savvy Insights for All Types of People](https://annas-archive.gl/md5/be9e04d954aab875e2e9194c378f4c66)
   - https://annas-archive.gl/md5/52ebb09a0f6406107e41dfe84349b19e
   - [Dario Nardi, Linda V. Berens - The Sixteen personality types: Descriptions for self-discovery](https://annas-archive.gl/md5/b41fd87a169cc110cc220eba94c9859d)
