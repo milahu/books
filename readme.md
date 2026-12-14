@@ -1541,6 +1541,19 @@ german: bücher zum thema selbstorganisation (rote pillen)
     (via: Michael Yon)
     - analysis of brainwashing techniques and thought control in totalitarian states
     - todo übersetzen: Joost A. M. Meerloo - Die Vergewaltigung des Geistes: Die Psychologie der Gedankenkontrolle, des geistigen Mordes und der Gehirnwäsche (1956)
+- todo: Community Organizing: https://www.fo-co.info/organizing/literatur/saul-d-alinsky-anleitung-zum-maechtigsein/
+  - Shel Trapp – Dynamiken des Organizing
+  - „Handbuch Community Organizing“
+  - Saul D. Alinsky: Anleitung zum Mächtigsein
+  - Paul A. Cromwell
+  - FOCO e.V.
+  - Wolfgang Goede
+  - Walter Häcker
+  - Larry McNeil
+  - Hille Richers
+  - Michael Rothschuh
+  - Lothar Stock
+  - Peter Szynka
 
 
 
