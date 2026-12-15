@@ -1714,7 +1714,15 @@ FIXME merge into section "books"
   - todo: Christian Rätsch - Medizin aus dem Regenwald. Die Weisheit der Naturvölker (9783930706143)
   - todo: Christian Rätsch - Pflanzen der Liebe - Aphrodisiaka in Mythos, Geschichte und Gegenwart (9783939690016)
   - todo: Christian Rätsch - Lexikon der Zauberpflanzen aus ethnologischer Sicht (9783928127073)
-- [Helga Baureis – Rendezvous mit Ayahuasca (2014)](https://annas-archive.gl/search?q=Helga+Baureis+%E2%80%93+Rendezvous+mit+Ayahuasca)
+- todo: Gerardo Reichel-Dolmatoff - Das schamanische Universum: Schamanismus, Bewußtsein und Ökologie in Südamerika (9783424013344)
+- Ayahuasca
+  - [Helga Baureis – Rendezvous mit Ayahuasca: Grenzerfahrungen im Dschungel (2014)](https://annas-archive.gl/search?q=Rendezvous+mit+Ayahuasca%3A+Grenzerfahrungen+im+Dschungel)
+  - [Joseph Tafur - Der Spirit von Ayahuasca (2019)](https://annas-archive.gl/md5/7160b7b2645da735d2e727f42b150b28)
+  - todo: Kajuyali Tsamani - Ayahuasca-Yagé: der Schamanische Weg zu Neuen Erkenntnissen (2003)
+  - [Marion Müller - Das Universum Lauert Überall: Ayahuasca – eine Reise in die Welt der Möglichkeiten (2020)](https://annas-archive.gl/md5/695039af0cc4bfd62ccf31b156003afb)
+  - [Christian Rätsch - Ayahuasca: Rituale, Zaubertränke und visionäre Kunst aus Amazonien (2006)](https://annas-archive.gl/md5/c7e7ccad9018b2082957691e352b0b76)
+  - [Govert Derix - Ayahuasca, eine Kritik der psychedelischen Vernunft: Philosophisches Abenteuer am Amazonas (2004)](https://annas-archive.gl/search?q=Govert+Derix+-+Ayahuasca%2C+eine+Kritik+der+psychedelischen+Vernunft)
+  - todo: Kristina Jessen - Der Weg des Kolibris: Meine Reise mit Ayahuasca
 - todo: [Aldous Huxley](https://www.goodreads.com/author/show/3487.Aldous_Huxley)
   - Aldous Huxley - Brave New World (1932)
   - [Aldous Huxley - Die Pforten der Wahrnehmung: Meine Erfahrungen mit Meskalin (1954)](https://annas-archive.gl/md5/4137965797713ca6064ea6285cb70e0f)
