@@ -1694,19 +1694,26 @@ FIXME merge into section "books"
 - [Tolzin Verlag](https://tolzin-verlag.com/) - Impfgegner (via [Gerd Reuther](https://www.engelsdorfer-verlag.de/Medizin/Allgemeines/Riskanter-Schutz-300-Jahre-Immunisierungsversuche::8471.html))
 - [Werner Wasserberg - Der Staat als Räuberbande: Der Staat ist die größte Gefahr für Ihre Freiheit und Ihren Wohlstand - Band II (2014)](https://shop.tredition.com/booktitle/Der_Staat_als_R%3fuberbande/W-1_36224)
 - Christian Rätsch
-  - Christian Rätsch - Der heilige Hain: Germanische Zauberpflanzen, heilige Bäume und schamanische Rituale (2005)
-  - Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - 140 eur
-  - Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - Band 2 - 130 eur
-  - Christian Rätsch - Vom Forscher, der auszog, das Zaubern zu lernen (2012)
-  - Christian Rätsch - Hanf als Heilmittel (2016)
-  - Christian Rätsch - Das Tor zu inneren Räumen (2023)
-  - Christian Rätsch - Abgründige Weihnachten (2014)
-  - Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)
+  - todo: Christian Rätsch - Der heilige Hain: Germanische Zauberpflanzen, heilige Bäume und schamanische Rituale (2005)
+  - todo: Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - 140 eur
+  - todo: Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - Band 2 - 130 eur
+  - todo: Christian Rätsch - Vom Forscher, der auszog, das Zaubern zu lernen (2012)
+  - todo: Christian Rätsch - Hanf als Heilmittel (2016)
+  - todo: Christian Rätsch - Das Tor zu inneren Räumen (2023)
+  - todo: Christian Rätsch - Abgründige Weihnachten (2014)
+  - todo: Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)
     WIP
-  - Christian Rätsch - Zauberpflanze Alraune (2013)
-  - Christian Rätsch - Gesänge der Maria Sabina (2015)
-  - Christian Rätsch - Psychedelische Tomaten (2017)
-  - Christian Rätsch - Maria Sabina (2024)
+  - todo: Christian Rätsch - Zauberpflanze Alraune (2013)
+  - todo: Christian Rätsch - Gesänge der Maria Sabina (2015)
+  - todo: Christian Rätsch - Psychedelische Tomaten (2017)
+  - todo: Christian Rätsch - Maria Sabina (2024)
+  - todo: Christian Rätsch - Meine Begegnungen mit Schamanenpflanzen (9783038004394)
+  - todo: Christian Rätsch - Die Steine der Schamanen. Kristalle, Fossilien und die Landschaften des Bewusstseins (9783424013818)
+  - todo: Christian Rätsch - Namaste Yeti - Geschichten vom Wilden Mann (9783426038017)
+  - todo: Christian Rätsch - Ein Kosmos im Regenwald (Diederichs Gelbe Reihe, Band 48) (9783424007480)
+  - todo: Christian Rätsch - Medizin aus dem Regenwald. Die Weisheit der Naturvölker (9783930706143)
+  - todo: Christian Rätsch - Pflanzen der Liebe - Aphrodisiaka in Mythos, Geschichte und Gegenwart (9783939690016)
+  - todo: Christian Rätsch - Lexikon der Zauberpflanzen aus ethnologischer Sicht (9783928127073)
 - [Helga Baureis – Rendezvous mit Ayahuasca (2014)](https://annas-archive.gl/search?q=Helga+Baureis+%E2%80%93+Rendezvous+mit+Ayahuasca)
 - todo: [Aldous Huxley](https://www.goodreads.com/author/show/3487.Aldous_Huxley)
   - Aldous Huxley - Brave New World (1932)
