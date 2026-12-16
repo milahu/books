@@ -1701,8 +1701,7 @@ FIXME merge into section "books"
   - todo: Christian Rätsch - Hanf als Heilmittel (2016)
   - todo: Christian Rätsch - Das Tor zu inneren Räumen (2023)
   - todo: Christian Rätsch - Abgründige Weihnachten (2014)
-  - todo: Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)
-    WIP
+  - [Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)](https://libgen.bz/file.php?md5=2c7d9f414893347becf9727b4d106a97)
   - todo: Christian Rätsch - Zauberpflanze Alraune (2013)
   - todo: Christian Rätsch - Gesänge der Maria Sabina (2015)
   - todo: Christian Rätsch - Psychedelische Tomaten (2017)
