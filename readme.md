@@ -971,8 +971,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
     WIP
   - todo: Michael Grandt - Schlachtfeld Deutschland: Wie die Regierung unser Land in den Krieg treibt
     WIP
-  - todo: Michael Grandt - Jesus: Leben und Wirken des Jesus von Nazareth
-    WIP
   - todo: Michael Grandt - Ohne SPD wäre Hitler nicht an die Macht gekommen
     WIP (wrong book? Joachim Siegerist - Ich kann den Mund nicht halten)
   - todo: Michael Grandt - Schwarzbuch Waldorf
@@ -1000,6 +998,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Michael Grandt - Klassiker der antiken Geschichtsschreibung
   - todo: Michael Grandt - Jugendokkultismus. Faszination des Verborgenen
   - todo: Michael Grandt - Die Geschichte Roms. Von den Etruskern bis zum Untergang des römischen Reiches
+- todo: Michael Grant - Jesus: Leben und Wirken des Jesus von Nazareth
+  WIP
 - todo: Michael Brückner - Achtung Finanzdiktatur (2025)
   https://www.kobo.com/de/de/search?query=Michael+Br%C3%BCckner+-+Achtung+Finanzdiktatur&pagenumber=1&fclanguages=de&ssId=EnrE0WRgxEBkXOdn5r9x0&sId=23e854c9-0117-4444-b666-8bb4ec18016f
 - todo: Andreas Eenfeldt - Echt fett: Iss dich satt und nimm ab: Warum uns Kohlenhydrate und Zucker süchtig machen (2018)
