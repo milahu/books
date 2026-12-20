@@ -1703,7 +1703,8 @@ FIXME merge into section "books"
   - todo: Christian Rätsch - Enzyklopädie der psychoaktiven Pflanzen - Band 2 - 130 eur
   - todo: Christian Rätsch - Vom Forscher, der auszog, das Zaubern zu lernen (2012)
   - todo: Christian Rätsch - Hanf als Heilmittel (2016)
-  - todo: Christian Rätsch - Das Tor zu inneren Räumen (2023)
+  - [Christian Rätsch - Das Tor zu inneren Räumen (2023)](https://libgen.bz/file.php?md5=21bf18d6df87928a40405c4fc13c6999)
+    ([epub](https://z-lib.gl/book/eJLLy0OwJz/das-tor-zu-inneren-r%C3%A4umen-heilige-pflanzen-und-psychedelische-substanzen-als-quelle-spiritueller-in.html))
   - todo: Christian Rätsch - Abgründige Weihnachten (2014)
   - [Arno Adeelars, Christian Rätsch - Ayahuasca: Die Jaguarmedizin des Amazonas (2017)](https://libgen.bz/file.php?md5=2c7d9f414893347becf9727b4d106a97)
   - todo: Christian Rätsch - Zauberpflanze Alraune (2013)
