@@ -1558,6 +1558,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - Michael Rothschuh
   - Lothar Stock
   - Peter Szynka
+- [Alfred R. Stielau-Pallas - Die Macht der Dankbarkeit (2024)](https://libgen.bz/file.php?md5=7e61d56dc501688c9ec32ff8843bac1e)
 
 
 
