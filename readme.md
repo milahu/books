@@ -996,6 +996,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Michael Grandt - Klassiker der antiken Geschichtsschreibung
   - todo: Michael Grandt - Jugendokkultismus. Faszination des Verborgenen
   - todo: Michael Grandt - Die Geschichte Roms. Von den Etruskern bis zum Untergang des römischen Reiches
+  - todo: Michael Grandt - Staatsgeheimnis NGO-Finanzierung
 - todo: Michael Grant - Jesus: Leben und Wirken des Jesus von Nazareth
   WIP
   - todo: Michael Grant - Das Heilige Land. Geschichte des Alten Israel
