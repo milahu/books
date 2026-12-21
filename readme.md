@@ -1563,6 +1563,27 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - Lothar Stock
   - Peter Szynka
 - [Alfred R. Stielau-Pallas - Die Macht der Dankbarkeit (2024)](https://libgen.bz/file.php?md5=7e61d56dc501688c9ec32ff8843bac1e)
+- [Heiko Schrang](https://www.goodreads.com/author/show/8380975.Heiko_Schrang)
+  - [Heiko Schrang - Die Jahrhundertlüge, die nur Insider kennen (2013)](https://libgen.bz/edition.php?id=141793125)
+    (todo: hörbuch)
+  - [Heiko Schrang - Die Jahrhundertlüge, die nur Insider kennen 2 (2014)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Die+Jahrhundertl%C3%BCge+die+nur+Insider+kennen)
+    (todo: hörbuch)
+  - [Heiko Schrang - Die Jahrtausendlüge - Das verbotene Wissen (2024)](https://libgen.bz/file.php?md5=4c79e62d0db6c7d30085726869abb504)
+    (todo: hörbuch)
+  - [Heiko Schrang - Im Zeichen der Wahrheit (2017)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Im+Zeichen+der+Wahrheit)
+    (todo: hörbuch)
+  - [Heiko Schrang - Die Souveränitätslüge (2014)](https://libgen.bz/edition.php?id=149503370)
+    (todo: hörbuch)
+  - [Heiko Schrang - Die GEZ-Lüge (2016)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Die+GEZ-L%C3%BCge)
+    (todo: hörbuch)
+  - [Heiko Schrang - Kulturmarxismus: Eine Idee vergiftet die Welt (2019)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Kulturmarxismus%3A+Eine+Idee+vergiftet+die+Welt)
+    (todo: hörbuch)
+  - [Heiko Schrang - NEO - Dein Schlüssel zur Freiheit (2022)](https://libgen.bz/edition.php?id=205498768)
+    (todo: hörbuch)
+  - [Heiko Schrang - Das Geheimnis der Weltstars: Zwischen Genie und Wahnsinn (2023)](https://libgen.bz/file.php?md5=d4a082fc6b233dea4cc23cb368e9b42a)
+    (todo: hörbuch)
+  - [Heiko Schrang - 33 Stars ermordet: Darum mussten sie sterben (2026)](https://libgen.bz/file.php?md5=cf52ea3084982b469ab1562bc7ed7118)
+    (todo: hörbuch)
 
 
 
