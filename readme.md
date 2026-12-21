@@ -979,8 +979,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
       Sind die Waldorfschulen esoterisch-okkulte Weltanschauungsinstitute?
       Vertrat Rudolf Steiner rassistisches Gedankengut?
   - todo: Michael Grandt - Schlachtfeld Ukraine: Angriff oder Präventionskrieg
-  - todo: Michael Grandt - Das Heilige Land. Geschichte des Alten Israel
-    WIP
   - todo: Michael Grandt - Der Untergang des Römischen Reiches
     WIP
   - todo: Michael Grandt - Antibiotika aus der Natur: Sanfte Heilung durch natürliche Medizin
@@ -1000,6 +998,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Michael Grandt - Die Geschichte Roms. Von den Etruskern bis zum Untergang des römischen Reiches
 - todo: Michael Grant - Jesus: Leben und Wirken des Jesus von Nazareth
   WIP
+  - todo: Michael Grant - Das Heilige Land. Geschichte des Alten Israel
+    WIP
 - todo: Michael Brückner - Achtung Finanzdiktatur (2025)
   https://www.kobo.com/de/de/search?query=Michael+Br%C3%BCckner+-+Achtung+Finanzdiktatur&pagenumber=1&fclanguages=de&ssId=EnrE0WRgxEBkXOdn5r9x0&sId=23e854c9-0117-4444-b666-8bb4ec18016f
 - todo: Andreas Eenfeldt - Echt fett: Iss dich satt und nimm ab: Warum uns Kohlenhydrate und Zucker süchtig machen (2018)
