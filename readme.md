@@ -984,6 +984,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Michael Grandt - Antibiotika aus der Natur: Sanfte Heilung durch natürliche Medizin
     WIP
   - todo: Michael Grandt - Ihre Vorsorgemappe: So schützen Sie Ihr Vermögen – Die wichtigsten Praxis-Tipps
+    WIP
   - todo: Michael Grandt - Lexikon der antiken Mythen und Gestalten
   - todo: Michael Grandt - Mittelmeerkulturen in der Antike
   - todo: Michael Grandt - Die Grünen: Zwischen Kindersex, Kriegshetze und Zwangsbeglückung
@@ -993,10 +994,12 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: Michael Grandt - GEZ: Wie mit Zwangsgebühren Staatspropaganda finanziert wird und warum diese abgeschafft werden sollten (2018)
   - todo: Michael Grandt - Vorsicht Lebensversicherung! Was Sie wissen müssen, um Ihr Geld zu schützen
   - todo: Michael Grandt - Schwarzbuch Satanismus. Innenansicht eines religiösen Wahnsystems
+    WIP
   - todo: Michael Grandt - Klassiker der antiken Geschichtsschreibung
   - todo: Michael Grandt - Jugendokkultismus. Faszination des Verborgenen
   - todo: Michael Grandt - Die Geschichte Roms. Von den Etruskern bis zum Untergang des römischen Reiches
   - todo: Michael Grandt - Staatsgeheimnis NGO-Finanzierung
+    WIP
 - todo: Michael Grant - Jesus: Leben und Wirken des Jesus von Nazareth
   WIP
   - todo: Michael Grant - Das Heilige Land. Geschichte des Alten Israel
