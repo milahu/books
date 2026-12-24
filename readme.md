@@ -542,6 +542,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
     [5-MeO-DIPT = Foxy](https://psychonautwiki.org/wiki/5-MeO-DIPT),
     [5-MeO-MiPT = Moxy](https://psychonautwiki.org/wiki/5-MeO-MiPT),
     ...)
+  - todo: [Alexander Shulgin - The Commemorative Edition of PiHKAL and TiHKAL (2018)](https://www.goodreads.com/book/show/43568729-the-commemorative-edition-of-pihkal-and-tihkal)
+    (out of print, extremely rare and expensive, about 1500 USD) (ISBN: 9780963009661)
 - [Stanislav Grof](https://www.goodreads.com/author/show/16010.Stanislav_Grof)
   - Stanislav Grof is known for his early studies of LSD and its effects on the psyche—the field of psychedelic psychotherapy. Building on his observations while conducting LSD research and on Otto Rank's theory of birth trauma, Grof constructed a theoretical framework for pre- and perinatal psychology and transpersonal psychology in which LSD trips and other powerfully emotional experiences were mapped onto one's early fetal and neonatal experiences. Over time, this theory developed into an in-depth "cartography" of the deep human psyche.
   - todo: Stanislav Grof - The Holotropic Mind: The Three Levels of Human Consciousness and How They Shape Our Lives
