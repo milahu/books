@@ -38,6 +38,8 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Cal Newport - Konzentriert arbeiten: Regeln für eine Welt voller Ablenkungen (2017)](https://annas-archive.gl/md5/990225713cb0cbae7f183f63b49ba78a)
     ([Hörbuch](cas/btih/acdf4b6f577568e19c349b973020b88d0b9dbd37.torrent))
     - original: [Cal Newport - Deep Work: Rules for Focused Success in a Distracted World (2016)](https://annas-archive.gl/search?q=Cal+Newport+-+Deep+Work)
+    - todo: Cal Newport - Digitaler Minimalismus
+    - todo: Sophie Leroy - Why Is It So Hard to Do My Work? The Challenge of Attention Residue When Switching Between Work Tasks
   - [Julia Cameron - Der Weg des Künstlers. Ein spiritueller Pfad zur Aktivierung unserer Kreativität (2000)](https://annas-archive.gl/md5/da4690f5a73b27c03fcfaefc88d86295)
     ([Hörbuch](cas/btih/95c07b916bc39d8fdea348d8d604d7e9bcf8f205.torrent))
     - original: [Julia Cameron - The Artist's Way: A Spiritual Path to Higher Creativity (1992)](https://annas-archive.gl/search?q=Julia+Cameron+-+The+Artist%27s+Way)
@@ -415,6 +417,25 @@ german: bücher zum thema selbstorganisation (rote pillen)
       - [Tilman Knechtel - Metanoia Magazin #22: Vereinte Nationen (UN)](https://libgen.bz/edition.php?id=204836400)
       - [Tilman Knechtel - Metanoia Magazin #23: Die Geschichte der EUdSSR](https://libgen.bz/edition.php?id=204836404)
       - [Tilman Knechtel - Metanoia Magazin #24: Aufstieg der EU auf den Trümmern Europas](https://libgen.bz/edition.php?id=204836405)
+    - todo: ExpressZeitung - Ausgabe 1 - November 2016
+      - aka: Metanoia Magazin - Ausgabe 1 - November 2016
+      - Inhalt:
+        - Die tägliche Dogma-Impfung
+        - Was steckt hinter der Chemtrail-Theorie?
+        - Wie das Medienkartell die öffentliche Meinung steuert
+        - Buchtipp: Eine Welt ohne Krebs
+        - Stehen wir "Am Vorabend der Weltrevolution"?
+    - todo: ExpressZeitung - Ausgabe 2 - Dezember 2016
+      - aka: Metanoia Magazin - Ausgabe 2 - Dezember 2016
+      - Inhalt:
+        - Ideologie statt Wissen: Wie politisch korrekte Indoktrination eine neue Gesellschaft formt. von Hagen Grell
+        - Hat die Demokratie versagt? (nach dem Trump-Sieg, Vertrauensverlust der Mainstream-Medien, Falschinformationen vor der Wahl)
+        - Artikel: Obamas Präsidentschaft: Acht Jahre Dauerkrieg
+        - Schleichender Genozid im Schatten humanitärer Kriege: Der Einsatz von Uranmunition und die Folgen
+        - (Gesundheitsgefahr Zucker)
+        - (Brustkrebs) von Gerhard Wisnewski
+        - Ist Präsident Trump "pro-life" und wird er seine Wahlversprechen halten?
+        - Nein zur Zwangsgebühr! von Heiko Schrang (GEZ)
 - [Wolfgang Eggert](https://www.goodreads.com/author/show/983329.Wolfgang_Eggert)
   - [Wolfgang Eggert - Das Komplott (2024) (Trump-Attentat)](https://github.com/milahu/wolfgang-eggert-das-komplott-2024)
   - [Wolfgang Eggert - Das Islamisierungskomplott: Wer spielt gegen Europa? (2020)](https://github.com/milahu/wolfgang-eggert-das-islamisierungskomplott-2020)
@@ -1181,6 +1202,37 @@ german: bücher zum thema selbstorganisation (rote pillen)
       (todo: audiobook)
       - english: [Friedrich Nietzsche - Thus Spoke Zarathustra (1883)](https://annas-archive.gl/search?q=Friedrich+Nietzsche+-+Thus+Spoke+Zarathustra)
         (todo: audiobook)
+    - todo: Friedrich Nietzsche - Zur Genealogie der Moral
+    - todo: Friedrich Nietzsche - Der Antichrist
+  - todo: Max Stirner - Der Einzige und sein Eigentum
+  - todo: Ibn Chaldūn - Die Muqaddima
+    - Stammesgesellschaft vs. dekadente Zivilisation
+    - Dieser Denker könnte für dich besonders interessant sein, weil er deine psychologischen und moralischen Kategorien mit Familienstruktur, Wehrhaftigkeit und gesellschaftlicher Organisation verbindet.
+    - Sein Zentralbegriff ist ʿAsabīya – Gruppensolidarität, Zusammenhalt und kollektive Handlungsfähigkeit.
+    - Seine Theorie beschreibt einen historischen Kreislauf:
+      Eine solidarische, widerstandsfähige Gruppe erobert die Herrschaft, wird wohlhabend, gewöhnt sich an Komfort, delegiert zunehmend ihre Verteidigung und verliert über Generationen jene Eigenschaften, die ihren Aufstieg ermöglicht haben.
+      Daraufhin kann sie von einer anderen, stärker zusammenhaltenden Gruppe verdrängt werden.
+  - todo: Ernst Jünger - Der Waldgang
+    - todo: Ernst Jünger - Eumeswil
+    - todo: Ernst Jünger - Über den Schmerz
+    - Jünger beschäftigt sich intensiv mit der Frage, wie ein Individuum unter den Bedingungen einer zunehmend durchorganisierten Gesellschaft seine Souveränität bewahren kann.
+    - Besonders interessant ist Jüngers Unterscheidung zwischen dem Anarchisten und dem Anarchen.
+      Der Anarchist will die Herrschaft abschaffen.
+      Der Anarch dagegen beansprucht zunächst die Herrschaft über sich selbst.
+      Er kann äußerlich innerhalb einer Ordnung leben, ohne sie innerlich als höchste Autorität anzuerkennen.
+      Das ist eine Form von Souveränität, die nicht notwendigerweise auf offene Konfrontation angewiesen ist.
+  - todo: Jose Ortega y Gasset - Der Aufstand der Massen
+    - Ortega entwickelt eine Dichotomie, die sehr gut zu deinem Gegensatz von kindisch und erwachsen sowie Anspruchsdenken und erarbeitetem Respekt passt.
+    - Der Massenmensch ist bei Ortega nicht notwendigerweise arm, ungebildet oder Angehöriger einer bestimmten sozialen Klasse.
+      Auch ein Millionär, Akademiker oder hochrangiger Funktionär kann ein Massenmensch sein.
+      Entscheidend ist, ob jemand sein Leben als etwas betrachtet, das andere für ihn einzurichten haben, oder als eine Aufgabe, die er selbst bewältigen muss.
+  - todo: Ayn Rand - Der ewige Quell (The Fountainhead)
+    - todo: Ayn Rand - Atlas Shrugged
+    - todo: Ayn Rand - The Virtue of Selfishness
+    - Rand entwickelt eine ausgesprochen systematische Gegenüberstellung von rationalem Eigeninteresse und Selbstaufopferung.
+    - Besonders interessant ist ihr Begriff des Second-Handers, also eines Menschen, der gewissermaßen aus zweiter Hand lebt.
+      Sein Selbstwert entsteht daraus, was andere über ihn denken. Seine Wünsche orientieren sich daran, was andere bewundern. Selbst seine Machtbestrebungen können Ausdruck seiner Abhängigkeit von anderen sein.
+      Damit würde Rand allerdings auch einen Menschen kritisieren, der ausschließlich danach strebt, andere zu dominieren.
   - [Paul Feyerabend - Wider den Methodenzwang: Skizze einer anarchistischen Erkenntnistheorie (1975)](https://annas-archive.gl/search?q=Paul+Feyerabend+-+Wider+den+Methodenzwang)
     - Feyerabend geht noch weiter als Popper. Er untersucht, wie selbst die Wissenschaft dogmatisch werden kann, wenn sie bestimmte Denkweisen und Methoden für grundsätzlich unzulässig erklärt.
     - Sein erkenntnistheoretischer Anarchismus richtet sich gegen die Monopolisierung der Wahrheit.
@@ -1571,7 +1623,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Heiko Schrang - Die Jahrhundertlüge, die nur Insider kennen 2 (2014)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Die+Jahrhundertl%C3%BCge+die+nur+Insider+kennen)
     (todo: hörbuch)
   - [Heiko Schrang - Die Jahrtausendlüge - Das verbotene Wissen (2024)](https://libgen.bz/file.php?md5=4c79e62d0db6c7d30085726869abb504)
-    (todo: hörbuch)
+    ([hörbuch](cas/btih/dd3167bc7baa1a7f7d000bf17926b90c8a68a9b4.torrent))
   - [Heiko Schrang - Im Zeichen der Wahrheit (2017)](https://libgen.bz/index.php?req=Heiko+Schrang+-+Im+Zeichen+der+Wahrheit)
     (todo: hörbuch)
   - [Heiko Schrang - Die Souveränitätslüge (2014)](https://libgen.bz/edition.php?id=149503370)
@@ -1585,7 +1637,72 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Heiko Schrang - Das Geheimnis der Weltstars: Zwischen Genie und Wahnsinn (2023)](https://libgen.bz/file.php?md5=d4a082fc6b233dea4cc23cb368e9b42a)
     (todo: hörbuch)
   - [Heiko Schrang - 33 Stars ermordet: Darum mussten sie sterben (2026)](https://libgen.bz/file.php?md5=cf52ea3084982b469ab1562bc7ed7118)
-    (todo: hörbuch)
+    ([hörbuch](cas/btih/c91cfbdda16a2f52dfc1178d8c622e60aa95db7a.torrent))
+- Edsger W. Dijkstra
+  - "Simplicity is prerequisite for reliability."
+  - todo: Edsger W. Dijkstra The Humble Programmer 1972
+    - "The competent programmer is fully aware of the strictly limited size of his own skull."
+- [Gary John Bishop - Unfuck Yourself: Raus aus dem Kopf, rein ins Leben (2016)](https://libgen.bz/file.php?md5=b833ac752955260e66a6018a63f9908e)
+  - original: [Gary John Bishop - Unfuck Yourself: Get Out of Your Head and Into Your Life (2016)](https://libgen.bz/index.php?req=Gary+John+Bishop+Yourself+Get+Out+of+Your+Head+and+Into+Your+Life)
+- todo übersetzen: Barbara Oakley, Terrence Sejnowski, Alistair McConville - Lernen, wie man lernt: Wie man in der Schule erfolgreich ist, ohne seine ganze Zeit mit Lernen zu verbringen. Ein Ratgeber für Kinder und Jugendliche
+  - original: [Barbara Oakley, Terrence Sejnowski, Alistair McConville - Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying. A Guide for Kids and Teens](https://libgen.bz/index.php?req=Barbara+Oakley+Learning+How+to+Learn)
+- todo: Florian Warweg
+  - todo: Florian Warweg - Verdrehen Vertuschen Verschweigen 1: Die Regierung auf der Bundespressekonferenz. Band 1: September bis Dezember 2023 (2026)
+    - Dieser Band versammelt alle Texte von Florian Warweg, die aus Anlass der Bundespressekonferenz-Fragestunden von September bis Dezember 2023 für die NachDenkSeiten entstanden sind. Der Auftaktband der Reihe »Verdrehen. Vertuschen. Verschweigen« enthält eine Einleitung von Helge Buttkereit und eine Dokumentation der gerichtlichen Auseinandersetzung, die eine Berichterstattung erst möglich gemacht hat.
+    - Mit zahlreichen Auszügen aus den Bundespressekonferenz-Protokollen; einige Zitate daraus:
+      - Wir kommentieren solche Berichte nicht.
+      - Herr Warweg, ich werde mich jetzt hier nicht mit Ihnen auf Diskussionen über Kuba einlassen.
+      - Ich werde hier nicht in eine Thematik, wer was an der Stelle genau sagt, einsteigen.
+      - Mir sind diese Tweets nicht mehr ganz geläufig.
+      - Die Medienberichterstattung haben wir zur Kenntnis genommen. Ich habe aber keine eigenen Erkenntnisse, die ich mit Ihnen teilen kann, und auf dieser Basis kann ich auch keine Einschätzung vornehmen.
+      - Wir haben, was das demokratische Klima angeht, durchaus Vertrauen in die ukrainischen Behörden und die ukrainische Regierung.
+      - Ich kann Ihnen nur sagen: Die Bundesregierung hat überhaupt gar keine eigenen Hinweise, die sie hier teilen kann.
+      - Die Bundesregierung hat sich in der Abstimmung so verhalten, wie sie sich verhalten hat. Das ist die Ansicht der Bundesregierung. Mehr ist dazu im Moment nicht zu sagen.
+      - Ich weiß, worauf Sie hinaus wollen.
+      - Es gibt zu der Causa überhaupt nichts Neues zu sagen.
+      - Ich kenne dieses Tribunal nicht, das Sie zitieren. Insofern habe ich dem nichts hinzuzufügen.
+      - Ich kann Ihnen hier dazu nichts Neues sagen.
+      - Ich würde das mit Abscheu und Empörung zurückweisen.
+      - Ich glaube, diese Frage ist hier jetzt schon mehrmals diskutiert worden, und ich habe ihr nichts hinzuzufügen.
+      - Ich habe Ihnen gesagt, dass Sie hier versuchen, Narrative in die Welt zu setzen.
+      - Manchmal fragen Sie das Gegenteil von dem, was Sie sagen wollen.
+      - Dazu fällt mir jetzt nicht mehr viel ein, ehrlich gesagt.
+      - Ich führe unseren Austausch in dieser Sache nicht mehr weiter. Wir haben hier klar Position bezogen, wie wir gegenüber der Öffentlichkeit, gegenüber Israel in internen Gesprächen in der Region kommunizieren, und das ist, glaube ich, sehr deutlich.
+  - todo: Florian Warweg - Prognose Staatszerfall? Analyse der Prognose- und Erklärungskraft des CIA Frühwarnsystems zu Staatszerfall, dem sogenannten Global Model (2008)
+    - Das bis heute umfangreichste Projekt, Staatszerfall wissenschaftlich aufzuarbeiten, stellt das im Frühjahr 1994 durch den damaligen Vizepräsidenten der Vereinigten Staaten von Amerika, Al Gore, zusammen mit der Central Intelligence Agency (CIA) initiierte State Failure Project (SFP) dar. Kernstück der Forschungsbemühungen war die Entwicklung eines quanitativen Frühwarnsystems für Staatszerfall, des sogenannten Global Forecasting Model of Political Instability, kurz Global Model (GM). Basierend auf der im Mai 2006 erstmals erfolgten Veröffentlichung eines Großteils der Daten und Ergebnisse des Projekts, unternimmt die vorliegende Arbeit eine kritische Analyse des GM. Zunächst wird, nach einer Einführung in die State Failure Debatte sowie die Frühwarnforschung, das GM auf methodologische, theoretische und analytische Schwächen im Bereich der Makroebene des Modells untersucht. Dies beinhaltet eine detaillierte Exploration der vorgenommenen Definitionen, der Datenauswahl sowie Modellbildung mit Fokus auf der abhängigen Variable. In einem zweiten Schritt werden die durch das GM selektionierten fünf unabhängigen Schlüsselvariablen auf ihre Konsistenz mit anderen Forschungsergebnissen, ihre statistische Signifikanz und ihre Verortung im kausalen Gefüge geprüft. Im Anschluss daran erfolgt eine Evaluierung der gezogenen kausalen Schlüsse sowie der generellen Vorhersage- und Erklärungsperformanz des Modells. Um das Vorhersage- und Erklärungspotenzial des Modells im konkreten Einzelfall zu testen, werden anschließend die fünf unabhängigen Schlüsselvariablen auf zwei Fallbeispiele, Kolumbien und Angola, angewandt. Die vorliegende Arbeit deckt in Folge der Analyse schwerwiegende methodologische, theoretische und systemische Schwächen auf. Als Quintessenz der Makro- sowie Fallanalyse lässt sich das Urteil fällen, dass das SFP nicht in der Lage war, ein überzeugendes Frühwarnmodell für Staatszerfall zu entwickeln.
+  - [Florian Warweg - Kuba als Führungsmacht? Eine These (Studienarbeit) (2003)](https://libgen.bz/file.php?md5=1332a1016b6b15debb26f6e22368cf69)
+    - Auseinandersetzung mit der Fragestellung, ob man Kuba als Führungsmacht in den Internationalen Beziehungen bezeichnen kann. Die Analyse fokussiert sich auf den Zeitraum von 1959 bis 1990. Aufbauend auf einer Operationalisierung des Terminus Führungsmacht wird die Entwicklung Kubas als regionale wie globale Führungsmacht, anhand von Machtressourcen im Bereich der Hart- und Softpower nachgezeichnet. Die Analyse kommt zu dem Ergebnis, dass Kuba zumindest in den untersuchten Bereichen der Hart- und Softpower über Führungsmachtstatus verfügte. Ausgehend von der Initialphase des kubanischen Strebens nach Führungsmacht in den Jahren 1959 bis 1967, über die dann folgende Verbreiterung des Wirkens als Führungsmacht bis zur endgültigen Etablierung Kubas als globale Führungsmacht ab dem Jahre 1975, wurde die Entwicklung Kubas zur Führungsmacht aufgezeigt sowie die Benennung als solche begründet und belegt, inklusive der Beweisführung, dass Kuba als autonomer Akteur in den internationalen Beziehungen zu bewerten ist. Während man in der Anfangsphase lediglich im Bereich der Ausbreitung des kubanischen Revolutionskonzeptes sowie eingeschränkt im Hartpowerbereich von einem Führungsmachtstatus sprechen konnte, steigerte sich das kubanische Führungsmachtpotenzial von 1968 bis 1975 und er erstreckte sich bereits auf Hartpower wie ein Großteil der Softpowerelemente und rechtfertigt die Benennung Kubas als Führungsmacht innerhalb der Entwicklungsländer. Von 1975 bis 1990 dienten mehr als 300.000 kubanische Soldaten und Militärberater in drei Kontinenten, sowie abhängig vom jeweiligen Jahr zwischen 11 000 bis 23 000 kubanische Entwicklungshelfer in 45 Ländern. Mittels der militärischen wie zivilen Präsenz wurde Einfluss genommen, wenn auch in unterschiedlicher Intensität, auf die politische wie auch sozioökonomische Entwicklung von 45 Ländern. Man kann folglich sowohl in quantitativen wie auch qualitativen Maßstäben Kuba in dieser Epoche im Hart- wie auch Softpowerbereich als eine Führungsmacht bezeichnen, denn, wie schon der Harvard Professors Jorge I. Domínguez, in seiner Einführung zu seinem 1989 verfassten Standardwerk über die kubanische Außenpolitik schrieb, „Cuba is a small country, but it has [had] the foreign policy of a big power“ (Dominguez 1989: 7).
+- todo: Hannes Hofbauer, Stefan Kraft - Kriegsfolgen: Wie der Kampf um die Ukraine die Welt verändert (2023)
+  - In diesem Buch werden die Vorgeschichte des Konflikts, der Kriegsgang selbst, die Beteiligung des westlichen Bündnisses über Waffenlieferungen für die Ukraine und Sanktionen gegen Russland, das Erstarken der politischen Rechten in Kiew und Moskau sowie die Rolle der Medien im transatlantischen Raum durchleuchtet. Dem Vormarsch der NATO und dem wirtschaftlichen Ausgriff der EU in Richtung Osten steht das Konzept „russki mir“ gegenüber, das die Zusammenführung der „russischen Welt“ betreibt. Die Ukraine ist zwischen Ost und West – nicht zum ersten Mal in der Geschichte – zum Spielball im geopolitischen Ringen geworden. Die von Brüssel ausgerufene Parteinahme für Kiew hat in Windeseile zu einer russophoben Stimmung im Westen geführt, die selbst vor verstorbenen russischen Künstlern – und erst recht vor lebenden – nicht Halt macht. Das Canceln russischer Kultur stellt der sogenannten „Werte­gemeinschaft“ ein katastrophales Zeugnis aus und erinnert in Vielem an ein längst überwunden geglaubtes Feindbild Russland. Dem entgegenzutreten und die Hintergründe des Krieges vorurteilsfrei zu bewerten, haben sich die Autorinnen und Autoren dieses Bandes zur Aufgabe gemacht.
+- todo: Max Otte - Doktorarbeit https://youtu.be/6zPEkuzwecs?t=769
+- todo: Jan van Helsing
+  - todo: Jan van Helsing - Der dritte Weltkrieg
+- todo: Birgit Fischer
+- todo: Markus Krall - Götzendämmerung
+- [Fabian Kowallik](https://www.goodreads.com/author/show/55123879.Fabian_Kowallik) (aka: Exiled Medic)
+  - [Fabian Kowallik - Die Ernährungslügen - Wie man isst, um nicht krank zu werden (2024)](https://libgen.bz/file.php?md5=df6632a05ea6818da0f5fa54a3569ba4)
+  - todo: Fabian Kowallik - Die Krankheitslügen - Was man macht, um nicht krank zu werden: Medizinische Lügen entlarvt - eine praktische Anleitung mit natürlichen Heilmethoden für nahezu jedes Problem. Inklusive Nährstoff- und Heilpflanzen von A-Z (2026)
+  - todo: Fabian Kowallik - Das originale Gottesnahrung Kochbuch - Buch mit 60+ Rezepten für Heilung, Energie & Gesundheit - Fabian Kowallik & Gamze Kılıçarslan - Praxisbuch Ernährungslügen (2025)
+- todo: Derrick Broze - The Pyramid Of Power
+- [Zbigniew Brzezinski - Die einzige Weltmacht (1997)](https://libgen.bz/index.php?req=Zbigniew+Brzezinski+-+Die+einzige+Weltmacht)
+- todo: Morgan Housel - Über die Psychologie des Geldes
+  (todo: hörbuch)
+- todo: Daniel Seifert  Lies dich erfolgreich
+- Aikido
+  - [Rolf Brand - Aikido: Lehren und Techniken des harmonischen Weges (2000) (9783806821208) (6eur)](https://z-lib.gl/s/?q=Rolf+Brand+-+Aikido%3A+Lehren+und+Techniken+des+harmonischen+Weges)
+  - [Michael Russ - Aikido TOHO IAI: Aikido und Schwertkunst (2005) (9783898991360) (12eur)](https://z-lib.gl/s/?q=Michael+Russ+-+Aikido+TOHO+IAI%3A+Aikido+und+Schwertkunst)
+  - [Stefan Stenudd - Aikibatto: Sword Exercises for Aikido Students (2007) (9781419658785) (15eur)](https://libgen.bz/index.php?req=Stefan+Stenudd+-+Aikibatto%3A+Sword+Exercises+for+Aikido+Students)
+  - [John Stevens - The Shambhala Guide to Aikido (1996) (9781570621703) (19eur)](https://z-lib.gl/s/John%20Stevens%20-%20The%20Shambhala%20Guide%20to%20Aikido)
+  - [Kisshomaru Ueshiba - Aikido (1985) (9780870406294) (40eur)](https://libgen.bz/index.php?req=Kisshomaru+Ueshiba+-+Aikido)
+    - todo: Kisshomaru Ueshiba - Der Geist des Aikido (2003) (9783932337376) (8eur)
+  - todo: Gaku Homma - The Structure of Aikido: Volume 1: Kenjutsu and Taijutsu Sword and Open-Hand Movement Relationships (2018) (9781883319557) (10eur)
+  - todo: Morihei Ueshiba - Budo – Das Lehrbuch des Gründers des Aikido (2022) (9783948378103) (20eur)
+- todo: Karma-glin-pa, Kazi Dawa-Samdup - Das Tibetanische Totenbuch – Ein Weisheitsbuch der Menschheit (1995) (Übersetzung von Walter Y. Evans-Wentz)
+- Shamanism
+  - [Kenneth Meadows - Shamanic Experience](https://z-lib.gl/s/Kenneth%20Meadows%20-%20Shamanic%20Experience)
+  - todo: Schamanismus – Die verlorene Tradition
+  - todo: Gottlieb Guntern - Götter, Helden und Schamanen
+  - todo: Schamanische Welten / Heilkunst
 
 
 
