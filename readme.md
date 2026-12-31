@@ -1484,7 +1484,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Abraham H. Maslow - Motivation und Persönlichkeit (1954)](https://annas-archive.gl/md5/bd1c0e788e86932cab47581c389f900c)
     - original: [Abraham H. Maslow - Motivation and Personality (1954)](https://annas-archive.gl/search?q=Maslow+-+Motivation+and+Personality&lang=en)
 - Arno Gruen
-  - todo: Arno Gruen - Der Wahnsinn der Normalität: Realismus als Krankheit. Eine Theorie zur menschlichen Destruktivität (1987)
+  - [Arno Gruen - Der Wahnsinn der Normalität: Realismus als Krankheit. Eine Theorie zur menschlichen Destruktivität (1987)](https://github.com/milahu/arno-gruen-der-wahnsinn-der-normalitaet-1987)
     - english: [Arno Gruen - The Insanity of Normality: Realism As Sickness. Toward Understanding Human Destructiveness (1987)](https://annas-archive.gl/md5/17c5c0abd793b343703ab61e4141d8ea)
     - turkish: [Arno Gruen - Normalliğin Deliliği (1987)](https://annas-archive.gl/md5/73373524725e1a176d303fbab7c1b085)
   - [Arno Gruen - Der Verrat am Selbst: Die Angst vor Autonomie bei Mann und Frau (1984)](https://annas-archive.gl/md5/21eb494e3cd1c26dacd32701a2128d21)
