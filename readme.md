@@ -1389,8 +1389,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - todo: [Silvia Kirsch - Selbstversorger & Einmachen (2020)](https://mygully.com/showthread.php?t=8706514)
     WIP
   - todo übersetzen: [Looby Macnamara - People and Permaculture (2012)](https://annas-archive.gl/md5/3295b0882892f23444ea9acdf6d8275b)
-  - todo: David Holmgren - Permakultur: Gestaltungsprinzipien für zukunftsfähige Lebensweisen (2002)
-    WIP
+  - [David Holmgren - Permakultur: Gestaltungsprinzipien für zukunftsfähige Lebensweisen (2021)](https://github.com/milahu/david-holmgren-permakultur-gestaltungsprinzipien-2021)
     - original: [David Holmgren - Permaculture: Principles and Pathways beyond Sustainability (2002)](https://annas-archive.gl/search?q=David+Holmgren+-+Permaculture&lang=en)
 - Gemüsegarten
   - [Joachim Mayer - Das große GU Handbuch Gemüse-Anbauplanung: Das Standardwerk für Selbstversorger - jahrelang reiche Ernte durch gute Planung (2025)](https://annas-archive.gl/search?q=Joachim+Mayer+-+Gem%C3%BCse-Anbauplanung)
