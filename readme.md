@@ -12,6 +12,13 @@ german: bücher zum thema selbstorganisation (rote pillen)
 
 - [Shawn Baker - Die Fleischfresser-Diät (2021)](github.com/milahu/shawn-baker-die-fleischfresser-diaet-2021)
   ([epub](https://libgen.bz/file.php?md5=9ab61fcf66e9c1cf656cbb2cef090a4e))
+  - "Dieses Buch wird zweifellos sehr viele Leute verärgern.
+    Ethisch motivierte Veganer werden es hassen, aber das ist natürlich nicht überraschend.
+    Denn ich bin dafür, Fleisch zu essen - viel Fleisch.
+    Ernährungswissen­schaftler werden sich durch das Buch bedroht fühlen, weil meine Empfehlungen der konventionellen Sichtweise widersprechen, an der wir seit einem Jahrhundert festhalten.
+    Außerdem werden sie den Mangel an gründlichen Studien zu diesem Thema anprangern.
+    Am wütendsten werden jedoch die Menschen sein, die sich für die carnivore Diät entscheiden und dann feststellen,
+    dass alles, was sie im Laufe der vorherigen Jahre zum Thema Ernährung gelernt haben, völliger Müll war."
   - [Julia Ross - Was die Seele essen will: Die Mood Cure (2015)](https://github.com/milahu/julia-ross-die-mood-cure)
 - [Speed Reading. von Tony Buzan. 2017. EPUB](https://libgen.bz/file.php?md5=a2fb130a3918610188df78149924c669)
   - [Speed Reading. von Tony Buzan. 2016. Print](https://github.com/milahu/tony-buzan-speed-reading-german-edition-2016)
