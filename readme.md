@@ -19,7 +19,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
     Außerdem werden sie den Mangel an gründlichen Studien zu diesem Thema anprangern.
     Am wütendsten werden jedoch die Menschen sein, die sich für die carnivore Diät entscheiden und dann feststellen,
     dass alles, was sie im Laufe der vorherigen Jahre zum Thema Ernährung gelernt haben, völliger Müll war."
-  - [Julia Ross - Was die Seele essen will: Die Mood Cure (2015)](https://github.com/milahu/julia-ross-die-mood-cure)
 - [Ben Davidson - The Sun, The Earth and The Disaster Cycle (2025)](https://libgen.bz/edition.php?id=208647364)
   - pole shift and global flood all 6000 years. next pole shift around year 2040
   - todo übersetzen: Ben Davidson - Die Sonne, Die Erde, und Der Desaster-Zyklus (2025)
@@ -293,6 +292,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
   - [Michael Nehls - Die Formel gegen Alzheimer (2018)](https://annas-archive.gl/md5/561c7bac492d2edc1126a1c4c61eb0ac) ([Hörbuch](cas/btih/5eddc64e3b7122da3a99b7ce54253a17285f5381.torrent))
   - [Michael Nehls - Alzheimer ist heilbar (2015)](https://annas-archive.gl/md5/074da9b3869500e06874abfffbd03272) ([Hörbuch](cas/btih/4a38208adb5f2825f032361f3b94e0831366d70d.torrent))
   - [Michael Nehls - Die Alzheimer-Lüge (2014)](https://annas-archive.gl/md5/5f8c588a5167667754c1f3791b5d0cdb) ([Hörbuch](cas/btih/49585a3a2ee698e0be494189bb5a63e2e5f24ccc.torrent))
+- [Julia Ross - Was die Seele essen will: Die Mood Cure (2015)](https://github.com/milahu/julia-ross-die-mood-cure)
 - [Gerd Reuther - Tatort Vergangenheit: Wie eine Fake Past unsere Zukunft diktiert (2025)](https://github.com/milahu/gerd-reuther-tatort-vergangenheit-2025)
   - via: [Gerd Reuther, sinngemäß: "Die meisten Geschichten sind Lügen vom Mafia-Regime"](https://www.youtube.com/watch?v=GpJMivKkXsg&list=PLy_62rV6N39DgNCFozkGp9Q1YXKsOlChf&index=69)
   - [Gerd Reuther - Heilung Nebensache: Eine kritische Geschichte der europäischen Medizin von Hippokrates bis Corona (2021)](https://annas-archive.gl/md5/545d1f5a86551c864fd328189a19c6a9)
