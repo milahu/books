@@ -10,7 +10,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
 
 <!-- <books> -->
 
-- [Shawn Baker - Die Fleischfresser-Diät (2021)](github.com/milahu/shawn-baker-die-fleischfresser-diaet-2021)
+- [Shawn Baker - Die Fleischfresser-Diät (2021)](https://github.com/milahu/shawn-baker-die-fleischfresser-diaet-2021)
   ([epub](https://libgen.bz/file.php?md5=9ab61fcf66e9c1cf656cbb2cef090a4e))
   - "Dieses Buch wird zweifellos sehr viele Leute verärgern.
     Ethisch motivierte Veganer werden es hassen, aber das ist natürlich nicht überraschend.
