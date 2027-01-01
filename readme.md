@@ -20,6 +20,10 @@ german: bücher zum thema selbstorganisation (rote pillen)
     Am wütendsten werden jedoch die Menschen sein, die sich für die carnivore Diät entscheiden und dann feststellen,
     dass alles, was sie im Laufe der vorherigen Jahre zum Thema Ernährung gelernt haben, völliger Müll war."
   - [Julia Ross - Was die Seele essen will: Die Mood Cure (2015)](https://github.com/milahu/julia-ross-die-mood-cure)
+- [Ben Davidson - The Sun, The Earth and The Disaster Cycle (2025)](https://libgen.bz/edition.php?id=208647364)
+  - pole shift and global flood all 6000 years. next pole shift around year 2040
+  - todo übersetzen: Ben Davidson - Die Sonne, Die Erde, und Der Desaster-Zyklus (2025)
+    - Polsprung und Sintflut alle 6000 Jahre. Nächster Polsprung etwa ab dem Jahr 2040
 - [Speed Reading. von Tony Buzan. 2017. EPUB](https://libgen.bz/file.php?md5=a2fb130a3918610188df78149924c669)
   - [Speed Reading. von Tony Buzan. 2016. Print](https://github.com/milahu/tony-buzan-speed-reading-german-edition-2016)
   - [Paul R. Scheele - PhotoReading: Die neue Hochgeschwindigkeits-Lesemethode in der Praxis (1997)](https://github.com/milahu/paul-r-scheele-photoreading-lesemethode-1997)
@@ -1732,7 +1736,6 @@ german: bücher zum thema selbstorganisation (rote pillen)
 FIXME merge into section "books"
 
 - Manova Gegendruck 1-5 (die bücher hab ich schon, ich bin nur zu faul zum scannen...)
-- übersetzen: [Ben Davidson - The Sun, The Earth and The Disaster Cycle (2025)](https://libgen.bz/edition.php?id=208647364) - Polsprung und Sintflut alle 6000 Jahre. Nächster Polsprung etwa ab dem Jahr 2040
 - übersetzen: [John Stockwell - In Search of Enemies: A CIA Story (1978)](https://annas-archive.gl/search?q=John+Stockwell+-+In+Search+of+Enemies)
   - related: John Coleman, Gary Webb, Edward Snowden
 - übersetzen: [Endgame, Volume 2: Resistance. By Derrick Jensen](https://annas-archive.gl/md5/c5d433da58649d84397425bce662f0ee)
