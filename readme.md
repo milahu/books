@@ -310,6 +310,7 @@ german: bücher zum thema selbstorganisation (rote pillen)
     - https://www.vho.org/D/Geheim2/
     - https://archive.org/details/HelsingJanVanGeheimgesellschaften2InterviewMitJanVanHelsing1995384S.Scan
       - todo: upload to libgen (with OCR)
+  - [Jan van Helsing - Buch 3: Der Dritte Weltkrieg. Einhundert Seher schildern in ihren Visionen die Ereignisse der kommenden Jahre (2004)](https://libgen.bz/file.php?md5=0bdf8480ed5bc5f12a0d0b9ea8790f33)
 - todo übersetzen: [Eric S. Raymond - The Cathedral & the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary (1999)](https://annas-archive.gl/search?q=Eric+S.+Raymond+-+Cathedral+Bazaar&ext=pdf&lang=en)
 - [Linus Torvalds - Just For Fun: Wie ein Freak die Computerwelt revolutionierte (2001)](https://annas-archive.gl/search?q=Linus+Torvalds+-+Just+for+Fun&ext=pdf&lang=de)
   - original: [Linus Torvalds - Just for Fun: The Story of an Accidental Revolutionary (2001)](https://annas-archive.gl/search?q=Linus+Torvalds+-+Just+for+Fun&ext=pdf&lang=en)
