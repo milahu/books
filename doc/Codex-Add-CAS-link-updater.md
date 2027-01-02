@@ -168,3 +168,99 @@ Tested on a temporary copy of `readme.md`:
 - Zero changes on a second run
 
 The original `readme.md` remains unchanged.
+
+> ok, since i dont know which hosters have which books, i have built a small "book search aggregator" app:
+>
+> - example search by MD5 hash: [`https://milahu.github.io/book-mirrors/?md5=90b453e807586717113d61fbda41c05a`](https://milahu.github.io/book-mirrors/?md5=90b453e807586717113d61fbda41c05a)
+> - example search by name and language: [`https://milahu.github.io/book-mirrors/?q=Yuval+Noah+Harari+-+Homo+Deus&lang=en`](https://milahu.github.io/book-mirrors/?q=Yuval+Noah+Harari+-+Homo+Deus\&lang=en)
+>
+>
+>
+> so our python script `scripts/update-book-links.py` should replace all "annas-archive links" with "book-mirrors links"
+>
+>
+>
+> note: the script should handle all domains of annas-archive:
+>
+> - annas-archive.org
+> - annas-archive.gl
+> - annas-archive.pk
+> - annas-archive.gd
+
+<details><summary>2 previous messages</summary>
+
+> I’ll check the current script and README for Anna’s Archive link formats, then test the Book Mirrors conversion across all four domains.
+>
+> <details><summary>Ran 2 commands</summary>
+>
+> - Ran `ls scripts; cat scripts/update*py; grep -Eo 'https?://[^/ ]*annas-archive[^/ ]*/[^/? )]*' readme.md | sort | uniq -c | head -40; git status --short scripts`
+> - Ran `python3 - <<'PY'
+> from pathlib import Path
+> p=Path('scripts/update-book-links.py')
+> s=p.read_text().replace('LibGen links','Book Mirrors links')
+> s=s[:s.index('MD5_URL =')]+r'''ANNA = r"(?i:https?://annas-archive\.(?:org|gl|pk|gd))"
+> BOOK_MIRRORS = "https://milahu.github.io/book-mirrors/?"
+> MD5_URL = re.compile(
+>     ANNA + r"/md5/([0-9a-fA-F]{32})(?=[?#)\s>]|$)(\?&?)?"
+> )
+> SEARCH_URL = re.compile(ANNA + r"/search\?[ \t]*")
+>
+>
+> def book_mirrors_file_url(match):
+>     # The destination already has a query, so append any extra parameters with &.
+>     md5, query_separator = match.groups()
+>     return f"{BOOK_MIRRORS}md5={md5}" + ("&" if query_separator else "")
+>
+>
+> '''+s[s.index('def main():'):]
+> s=s.replace('libgen_file_url','book_mirrors_file_url')
+> s=s[:s.index('    # Replace only')]+'''    # Keep the entire search query, including language and repeated filters.
+>     updated, searches = SEARCH_URL.subn(BOOK_MIRRORS, updated)
+> '''+s[s.index('    count ='):]
+> p.write_text(s)
+> PY
+> python3 - <<'PY'
+> import tempfile, pathlib, shutil, subprocess
+> with tempfile.TemporaryDirectory() as tmp:
+>     root = pathlib.Path(tmp)
+>     (root/'scripts').mkdir()
+>     script = shutil.copy('scripts/update-book-links.py', root/'scripts')
+>     path = root/'readme.md'
+>     original = pathlib.Path('readme.md').read_bytes()
+>     path.write_bytes(original)
+>     base=b'https://milahu.github.io/book-mirrors/?'
+>     expected=original.replace(b'https://annas-archive.gl/md5/',base+b'md5=').replace(b'?&check=1',b'&check=1').replace(b'https://annas-archive.gl/search?  ',base).replace(b'https://annas-archive.gl/search?',base)
+>     for _ in range(2):
+>         subprocess.run([script], check=True)
+>         assert path.read_bytes()==expected
+>     h='90b453e807586717113d61fbda41c05a'
+>     q='q=Yuval+Noah+Harari+-+Homo+Deus&lang=en'
+>     for domain in ['org','gl','pk','gd']:
+>         host='https://annas-archive.'+domain
+>         path.write_text(f'{host}/md5/{h} {host}/search?{q}')
+>         subprocess.run([script],check=True)
+>         assert path.read_text()==f'{base.decode()}md5={h} {base.decode()}{q}'
+> PY
+> git diff --check -- scripts/update-book-links.py`
+>
+> </details>
+</details>
+
+Updated `scripts/update-book-links.py` to convert Anna’s Archive links to Book Mirrors links across all four domains (`.org`, `.gl`, `.pk`, `.gd`).
+
+It preserves MD5 hashes, search queries, language parameters, additional filters, and URL fragments.
+
+Verified on a temporary copy of `readme.md`:
+- 225 MD5 links converted
+- 319 search links converted
+- Zero changes on a second run
+
+Both example URL formats passed tests for all four domains.
+
+Run with:
+
+```bash
+./scripts/update-book-links.py
+```
+
+The original `readme.md` remains unchanged.
